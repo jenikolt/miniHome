@@ -1,0 +1,23 @@
+const { chromium } = require('D:/repos/gullprice/node_modules/playwright');
+const EXE = 'C:/Users/admin/AppData/Local/ms-playwright/chromium-1254/chrome-win64/chrome.exe';
+const URL = 'file:///D:/repos/tempchat/minihome/index.html';
+const QA = 'D:/repos/tempchat/minihome/qa/';
+(async () => {
+  const browser = await chromium.launch({ headless: true, executablePath: EXE, args: ['--ignore-gpu-blocklist', '--enable-gpu', '--no-sandbox'] });
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+  const errs = []; page.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); }); page.on('pageerror', (e) => errs.push(e.message));
+  const panelReady = async () => page.waitForFunction(() => { const p = document.querySelector('#infoPanel'); const s = getComputedStyle(p); return p.classList.contains('is-open') && s.visibility === 'visible' && parseFloat(s.opacity) > 0.96; }, null, { timeout: 25000 });
+  await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: 240000 });
+  await page.waitForFunction(() => document.body.classList.contains('is-ready') && window.__teplyUgol, null, { timeout: 120000 });
+  await page.waitForTimeout(2800);
+  await page.click('.hotspot[data-id="display"]'); await panelReady(); await page.waitForTimeout(900);
+  const fit1 = await page.evaluate(() => { const sc = document.querySelector('#panelScroll'); const li = document.querySelectorAll('.menu-list li'); const last = li[li.length - 1].getBoundingClientRect(); const r = sc.getBoundingClientRect(); return { rows: li.length, scrollHeight: sc.scrollHeight, clientHeight: sc.clientHeight, allVisible: last.bottom <= r.bottom + 1, lastBottom: Math.round(last.bottom), scrollBottom: Math.round(r.bottom) }; });
+  console.log('FIT INITIAL ' + JSON.stringify(fit1));
+  await page.screenshot({ path: QA + 'preview-display-panel.png' });
+  await page.click('[data-action="bell"]'); await page.waitForTimeout(1900);
+  const fit2 = await page.evaluate(() => { const sc = document.querySelector('#panelScroll'); const li = document.querySelectorAll('.menu-list li'); const last = li[li.length - 1].getBoundingClientRect(); const r = sc.getBoundingClientRect(); return { scrollHeight: sc.scrollHeight, clientHeight: sc.clientHeight, allVisible: last.bottom <= r.bottom + 1 }; });
+  console.log('FIT AFTER BELL ' + JSON.stringify(fit2));
+  await page.screenshot({ path: QA + 'preview-bell-focus.png' });
+  console.log('ERRORS ' + JSON.stringify(errs));
+  await browser.close();
+})().catch((e) => { console.error('FATAL', e); process.exit(1); });

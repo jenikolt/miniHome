@@ -1,0 +1,4302 @@
+{
+  "generatedAt": "2026-12-19T20:26:46.510Z",
+  "url": "file:///D:/repos/tempchat/minihome/index.html",
+  "node": "v24.20.0",
+  "launchArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu",
+    "--no-sandbox"
+  ],
+  "limits": {
+    "handOpacityAtShotMin": 0.5,
+    "handOpacityIdleMax": 0.05,
+    "activeDomGraceMs": 80,
+    "switchWindowGraceMs": 60,
+    "switchDomGraceMs": 150,
+    "switchMinHandOpacity": 0.5,
+    "switchHandDropMax": 0.35,
+    "closeHandTimeoutMs": 60000,
+    "peak": {
+      "head": {
+        "squintMin": 0.65,
+        "purrMin": 0.65
+      },
+      "back": {
+        "tailWagMin": 0.65
+      },
+      "neck": {
+        "earsFlatMin": 0.65
+      },
+      "chin": {
+        "headLiftMin": 0.65
+      }
+    },
+    "dominance": {
+      "tailWag": {
+        "zone": "back",
+        "margin": 0.1
+      },
+      "earsFlat": {
+        "zone": "neck",
+        "margin": 0.05
+      },
+      "headLift": {
+        "zone": "chin",
+        "margin": 0.1
+      },
+      "squint": {
+        "zone": "head",
+        "margin": 0.05
+      },
+      "purr": {
+        "zone": "head",
+        "margin": 0.05
+      }
+    }
+  },
+  "desktop": {
+    "ready": {
+      "isReady": true,
+      "hasScene": true,
+      "fallbackHidden": true,
+      "loaderHidden": true,
+      "canvas": {
+        "w": 1440,
+        "h": 900
+      },
+      "catHotspotVisible": true,
+      "visibleHotspots": 6,
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) B390 GPU (0x0000B080) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "open": {
+      "opened": true,
+      "hasDeck": true
+    },
+    "layout": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "card": {
+        "x": 996,
+        "y": 95.9,
+        "w": 398,
+        "h": 708.1,
+        "left": 996,
+        "top": 95.9,
+        "right": 1394,
+        "bottom": 804.1
+      },
+      "scroll": {
+        "x": 1029,
+        "y": 129.9,
+        "w": 340,
+        "h": 646.1,
+        "left": 1029,
+        "top": 129.9,
+        "right": 1369,
+        "bottom": 776.1
+      },
+      "deck": {
+        "x": 1031,
+        "y": 353.5,
+        "w": 333,
+        "h": 179.4,
+        "left": 1031,
+        "top": 353.5,
+        "right": 1364,
+        "bottom": 532.9
+      },
+      "note": {
+        "x": 1031,
+        "y": 546.9,
+        "w": 333,
+        "h": 82.7,
+        "left": 1031,
+        "top": 546.9,
+        "right": 1364,
+        "bottom": 629.6
+      },
+      "lead": {
+        "x": 1031,
+        "y": 247.7,
+        "w": 333,
+        "h": 92.8,
+        "left": 1031,
+        "top": 247.7,
+        "right": 1364,
+        "bottom": 340.5
+      },
+      "visibleArea": {
+        "left": 1029,
+        "top": 129.9,
+        "right": 1369,
+        "bottom": 776.1
+      },
+      "deckInCard": true,
+      "deckInViewport": true,
+      "deckInVisibleArea": true,
+      "deckAfterLead": true,
+      "leadNextClass": "pet-deck",
+      "deckInsidePanelScroll": true,
+      "noteAfterDeck": true,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollTop": 0,
+      "scrollHeight": 646,
+      "clientHeight": 646,
+      "needsScrollForAll": false,
+      "zones": {
+        "head": {
+          "rect": {
+            "left": 1045,
+            "top": 398.2,
+            "right": 1193.5,
+            "bottom": 454.5,
+            "width": 148.5,
+            "height": 56.4
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Голова",
+          "hint": "жмурится и мурчит",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        },
+        "back": {
+          "rect": {
+            "left": 1201.5,
+            "top": 398.2,
+            "right": 1350,
+            "bottom": 454.5,
+            "width": 148.5,
+            "height": 56.4
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Спина",
+          "hint": "ходит хвостом",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        },
+        "neck": {
+          "rect": {
+            "left": 1045,
+            "top": 462.5,
+            "right": 1193.5,
+            "bottom": 518.9,
+            "width": 148.5,
+            "height": 56.4
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Шея",
+          "hint": "прижимает уши",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        },
+        "chin": {
+          "rect": {
+            "left": 1201.5,
+            "top": 462.5,
+            "right": 1350,
+            "bottom": 518.9,
+            "width": 148.5,
+            "height": 56.4
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Подбородок",
+          "hint": "поднимает голову",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        }
+      },
+      "buttonsCount": 4,
+      "buttonData": [
+        {
+          "zone": "head",
+          "action": "pet",
+          "aria": "По голове — жмурится и мурчит",
+          "type": "button",
+          "text": "Голова ЖМУРИТСЯ И МУРЧИТ"
+        },
+        {
+          "zone": "back",
+          "action": "pet",
+          "aria": "По спине — ходит хвостом",
+          "type": "button",
+          "text": "Спина ХОДИТ ХВОСТОМ"
+        },
+        {
+          "zone": "neck",
+          "action": "pet",
+          "aria": "По шее — прижимает уши",
+          "type": "button",
+          "text": "Шея ПРИЖИМАЕТ УШИ"
+        },
+        {
+          "zone": "chin",
+          "action": "pet",
+          "aria": "Под подбородком — поднимает голову",
+          "type": "button",
+          "text": "Подбородок ПОДНИМАЕТ ГОЛОВУ"
+        }
+      ],
+      "panelTitle": "Кошка Булочка",
+      "noteMood": "idle",
+      "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом.",
+      "activeZones": [],
+      "panelOpen": true
+    },
+    "contract": {
+      "hasTeplyUgol": true,
+      "hasWorldApi": true,
+      "hasApp": true,
+      "getCatStateIsFn": true,
+      "getStateIsFn": true,
+      "cat": {
+        "zone": "head",
+        "active": null,
+        "phase": "idle",
+        "progress": 0,
+        "handVisible": false,
+        "handOpacity": 0,
+        "squint": 0,
+        "purr": 0,
+        "tailWag": 0,
+        "earsFlat": 0,
+        "headLift": 0,
+        "eyeOpenScale": 0.5738719999999999,
+        "petCount": 0
+      },
+      "state": {
+        "doorOpen": true,
+        "rolling": false,
+        "curtainsClosed": false,
+        "time": "evening",
+        "ceilingOn": true,
+        "radioOn": false,
+        "temp": 220,
+        "catZone": "head",
+        "catPetCount": 0
+      },
+      "app": {
+        "patCount": 0,
+        "lastPetZone": null,
+        "hasPatCount": true,
+        "hasLastPetZone": true
+      },
+      "missingCatKeys": [],
+      "badCatNumbers": [],
+      "hasActiveKey": true,
+      "hasStateCatZone": true,
+      "hasStateCatPetCount": true
+    },
+    "idle": {
+      "cs": {
+        "zone": "head",
+        "active": null,
+        "phase": "idle",
+        "progress": 0,
+        "handVisible": false,
+        "handOpacity": 0,
+        "squint": 0,
+        "purr": 0,
+        "tailWag": 0,
+        "earsFlat": 0,
+        "headLift": 0,
+        "eyeOpenScale": 0.5738719999999999,
+        "petCount": 0
+      },
+      "state": {
+        "doorOpen": true,
+        "rolling": false,
+        "curtainsClosed": false,
+        "time": "evening",
+        "ceilingOn": true,
+        "radioOn": false,
+        "temp": 220,
+        "catZone": "head",
+        "catPetCount": 0
+      },
+      "app": {
+        "patCount": 0,
+        "lastPetZone": null,
+        "hasPatCount": true,
+        "hasLastPetZone": true
+      },
+      "dom": {
+        "mood": "idle",
+        "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом.",
+        "activeBtns": [],
+        "panelOpen": true,
+        "panelAriaHidden": "false",
+        "bodyPanelOpen": true
+      }
+    },
+    "zones": {
+      "head": {
+        "before": {
+          "cs": {
+            "zone": "head",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0,
+            "purr": 0,
+            "tailWag": 0,
+            "earsFlat": 0,
+            "headLift": 0,
+            "eyeOpenScale": 0.5738719999999999,
+            "petCount": 0
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "head",
+            "catPetCount": 0
+          },
+          "app": {
+            "patCount": 0,
+            "lastPetZone": null,
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "idle",
+            "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "snapshot": {
+          "cs": {
+            "zone": "head",
+            "active": "head",
+            "phase": "stroking",
+            "progress": 0.3668214285714296,
+            "handVisible": true,
+            "handOpacity": 0.9999955615262915,
+            "squint": 0.9188402277263311,
+            "purr": 0.9396475626515151,
+            "tailWag": 0.44600682129055075,
+            "earsFlat": 0.2199007012656416,
+            "headLift": 0.0996822815971092,
+            "eyeOpenScale": 0.08645298671755766,
+            "petCount": 1
+          },
+          "dom": {
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "activeBtns": [
+              "head"
+            ],
+            "mood": "head",
+            "noteText": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит.",
+            "focusedZone": "head",
+            "focusedIsPetZone": true
+          }
+        },
+        "shot": {
+          "file": "preview-cat-head.png",
+          "bytes": 1537799,
+          "ms": 642,
+          "before": {
+            "cs": {
+              "zone": "head",
+              "active": "head",
+              "phase": "stroking",
+              "progress": 0.3668214285714296,
+              "handVisible": true,
+              "handOpacity": 0.9999955615262915,
+              "squint": 0.9188402277263311,
+              "purr": 0.9396475626515151,
+              "tailWag": 0.44600682129055075,
+              "earsFlat": 0.2199007012656416,
+              "headLift": 0.0996822815971092,
+              "eyeOpenScale": 0.08645298671755766,
+              "petCount": 1
+            },
+            "dom": {
+              "panelOpen": true,
+              "panelAriaHidden": "false",
+              "activeBtns": [
+                "head"
+              ],
+              "mood": "head",
+              "noteText": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит.",
+              "focusedZone": "head",
+              "focusedIsPetZone": true
+            }
+          },
+          "after": {
+            "active": "head",
+            "progress": 0.598,
+            "handVisible": true,
+            "handOpacity": 1,
+            "mood": "head",
+            "activeBtns": [
+              "head"
+            ]
+          }
+        },
+        "after": {
+          "cs": {
+            "zone": "head",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.0031684853203403527,
+            "purr": 0.020441054018614593,
+            "tailWag": 0.008132244154085045,
+            "earsFlat": 0,
+            "headLift": 0.0007552413004527174,
+            "eyeOpenScale": 0.5721912072551484,
+            "petCount": 1
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "head",
+            "catPetCount": 1
+          },
+          "app": {
+            "patCount": 1,
+            "lastPetZone": "head",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "head",
+            "noteText": "Булочка замурчала — вы погладили её 1 раз по голове. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "analysis": {
+          "label": "zone-head",
+          "sampleCount": 177,
+          "activeSamples": 127,
+          "sampleErrors": 0,
+          "peaks": {
+            "progress": 0.9965714285714273,
+            "handOpacity": 0.9999999999999972,
+            "squint": 0.9199999877896468,
+            "purr": 0.9499955785961287,
+            "tailWag": 0.4499988013896288,
+            "earsFlat": 0.21999999982072993,
+            "headLift": 0.09999998364651959,
+            "minEyeOpenScale": 0.08583776647725051,
+            "maxEyeOpenScale": 0.5366656136108476
+          },
+          "firstActiveT": 1032.8,
+          "lastActiveT": 3988.5,
+          "firstHandT": 1032.8,
+          "lastHandT": 3988.5,
+          "handDropWhileActive": 0,
+          "maxGapMs": 900.2,
+          "maxActiveGapMs": 50.5,
+          "domSamples": 122,
+          "domMismatchCount": 0,
+          "domMismatch": [],
+          "noteTexts": [
+            "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит."
+          ],
+          "phasesAll": [
+            "idle",
+            "stroking",
+            "leaving"
+          ],
+          "phasesActive": [
+            "stroking"
+          ],
+          "transitions": [
+            {
+              "t": 37.8,
+              "active": null,
+              "progress": 0,
+              "handVisible": false,
+              "handOpacity": 0,
+              "mood": "idle",
+              "activeBtns": []
+            },
+            {
+              "t": 1032.8,
+              "active": "head",
+              "progress": 0.004,
+              "handVisible": true,
+              "handOpacity": 0.136,
+              "mood": "head",
+              "activeBtns": [
+                "head"
+              ]
+            },
+            {
+              "t": 4005.6,
+              "active": null,
+              "progress": 1,
+              "handVisible": true,
+              "handOpacity": 1,
+              "mood": "head",
+              "activeBtns": []
+            }
+          ]
+        },
+        "entered": true,
+        "completed": true,
+        "clickMs": 1056,
+        "focusInfo": {
+          "isPetZone": true,
+          "zone": "head",
+          "tag": "BUTTON"
+        }
+      },
+      "back": {
+        "before": {
+          "cs": {
+            "zone": "head",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.0022410256863820213,
+            "purr": 0.016169282987734318,
+            "tailWag": 0.006364584297430649,
+            "earsFlat": 0,
+            "headLift": 0.0005604103601951847,
+            "eyeOpenScale": 0.5726831986220935,
+            "petCount": 1
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "head",
+            "catPetCount": 1
+          },
+          "app": {
+            "patCount": 1,
+            "lastPetZone": "head",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "head",
+            "noteText": "Булочка замурчала — вы погладили её 1 раз по голове. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "snapshot": {
+          "cs": {
+            "zone": "back",
+            "active": "back",
+            "phase": "stroking",
+            "progress": 0.3635357142857152,
+            "handVisible": true,
+            "handOpacity": 0.9999950434469083,
+            "squint": 0.6191717024966532,
+            "purr": 0.7119421454945161,
+            "tailWag": 0.9907779485400331,
+            "earsFlat": 0.099951639882039,
+            "headLift": 0.02989964512433647,
+            "eyeOpenScale": 0.24541874863319535,
+            "petCount": 2
+          },
+          "dom": {
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "activeBtns": [
+              "back"
+            ],
+            "mood": "back",
+            "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+            "focusedZone": "back",
+            "focusedIsPetZone": true
+          }
+        },
+        "shot": {
+          "file": "preview-cat-back.png",
+          "bytes": 1563942,
+          "ms": 614,
+          "before": {
+            "cs": {
+              "zone": "back",
+              "active": "back",
+              "phase": "stroking",
+              "progress": 0.3635357142857152,
+              "handVisible": true,
+              "handOpacity": 0.9999950434469083,
+              "squint": 0.6191717024966532,
+              "purr": 0.7119421454945161,
+              "tailWag": 0.9907779485400331,
+              "earsFlat": 0.099951639882039,
+              "headLift": 0.02989964512433647,
+              "eyeOpenScale": 0.24541874863319535,
+              "petCount": 2
+            },
+            "dom": {
+              "panelOpen": true,
+              "panelAriaHidden": "false",
+              "activeBtns": [
+                "back"
+              ],
+              "mood": "back",
+              "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+              "focusedZone": "back",
+              "focusedIsPetZone": true
+            }
+          },
+          "after": {
+            "active": "back",
+            "progress": 0.593,
+            "handVisible": true,
+            "handOpacity": 1,
+            "mood": "back",
+            "activeBtns": [
+              "back"
+            ]
+          }
+        },
+        "after": {
+          "cs": {
+            "zone": "back",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.0017127828844889549,
+            "purr": 0.013344266249307585,
+            "tailWag": 0.015460876434127085,
+            "earsFlat": 0,
+            "headLift": 0,
+            "eyeOpenScale": 0.5729634166376995,
+            "petCount": 2
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "back",
+            "catPetCount": 2
+          },
+          "app": {
+            "patCount": 2,
+            "lastPetZone": "back",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "back",
+            "noteText": "Булочка замурчала — вы погладили её 2 раза по спине. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "analysis": {
+          "label": "zone-back",
+          "sampleCount": 153,
+          "activeSamples": 106,
+          "sampleErrors": 0,
+          "peaks": {
+            "progress": 0.999749999999999,
+            "handOpacity": 0.9999999999999974,
+            "squint": 0.6199999922474047,
+            "purr": 0.7199968220300587,
+            "tailWag": 0.9999974530086677,
+            "earsFlat": 0.09999999992377526,
+            "headLift": 0.02999999533247973,
+            "minEyeOpenScale": 0.24497936411253474,
+            "maxEyeOpenScale": 0.5486607254362876
+          },
+          "firstActiveT": 137.7,
+          "lastActiveT": 2930.6,
+          "firstHandT": 137.7,
+          "lastHandT": 2930.6,
+          "handDropWhileActive": 0,
+          "maxGapMs": 51.6,
+          "maxActiveGapMs": 51.6,
+          "domSamples": 102,
+          "domMismatchCount": 0,
+          "domMismatch": [],
+          "noteTexts": [
+            "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу."
+          ],
+          "phasesAll": [
+            "idle",
+            "stroking",
+            "leaving"
+          ],
+          "phasesActive": [
+            "stroking"
+          ],
+          "transitions": [
+            {
+              "t": 31.8,
+              "active": null,
+              "progress": 0,
+              "handVisible": false,
+              "handOpacity": 0,
+              "mood": "head",
+              "activeBtns": []
+            },
+            {
+              "t": 137.7,
+              "active": "back",
+              "progress": 0.004,
+              "handVisible": true,
+              "handOpacity": 0.134,
+              "mood": "back",
+              "activeBtns": [
+                "back"
+              ]
+            },
+            {
+              "t": 2959.1,
+              "active": null,
+              "progress": 1,
+              "handVisible": true,
+              "handOpacity": 1,
+              "mood": "back",
+              "activeBtns": []
+            }
+          ]
+        },
+        "entered": true,
+        "completed": true,
+        "clickMs": 154,
+        "focusInfo": {
+          "isPetZone": true,
+          "zone": "back",
+          "tag": "BUTTON"
+        }
+      },
+      "neck": {
+        "before": {
+          "cs": {
+            "zone": "back",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.0012900996526870624,
+            "purr": 0.011014876829845161,
+            "tailWag": 0.012651208345405254,
+            "earsFlat": 0,
+            "headLift": 0,
+            "eyeOpenScale": 0.5731876382570398,
+            "petCount": 2
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "back",
+            "catPetCount": 2
+          },
+          "app": {
+            "patCount": 2,
+            "lastPetZone": "back",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "back",
+            "noteText": "Булочка замурчала — вы погладили её 2 раза по спине. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "snapshot": {
+          "cs": {
+            "zone": "neck",
+            "active": "neck",
+            "phase": "stroking",
+            "progress": 0.35925000000000057,
+            "handVisible": true,
+            "handOpacity": 0.9999942757556013,
+            "squint": 0.7788723425337927,
+            "purr": 0.8695534739919273,
+            "tailWag": 0.39616101801294734,
+            "earsFlat": 0.9994708560257013,
+            "headLift": 0.25906980251785483,
+            "eyeOpenScale": 0.16070203071141398,
+            "petCount": 3
+          },
+          "dom": {
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "activeBtns": [
+              "neck"
+            ],
+            "mood": "neck",
+            "noteText": "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх.",
+            "focusedZone": "neck",
+            "focusedIsPetZone": true
+          }
+        },
+        "shot": {
+          "file": "preview-cat-neck.png",
+          "bytes": 1541396,
+          "ms": 694,
+          "before": {
+            "cs": {
+              "zone": "neck",
+              "active": "neck",
+              "phase": "stroking",
+              "progress": 0.35925000000000057,
+              "handVisible": true,
+              "handOpacity": 0.9999942757556013,
+              "squint": 0.7788723425337927,
+              "purr": 0.8695534739919273,
+              "tailWag": 0.39616101801294734,
+              "earsFlat": 0.9994708560257013,
+              "headLift": 0.25906980251785483,
+              "eyeOpenScale": 0.16070203071141398,
+              "petCount": 3
+            },
+            "dom": {
+              "panelOpen": true,
+              "panelAriaHidden": "false",
+              "activeBtns": [
+                "neck"
+              ],
+              "mood": "neck",
+              "noteText": "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх.",
+              "focusedZone": "neck",
+              "focusedIsPetZone": true
+            }
+          },
+          "after": {
+            "active": "neck",
+            "progress": 0.617,
+            "handVisible": true,
+            "handOpacity": 1,
+            "mood": "neck",
+            "activeBtns": [
+              "neck"
+            ]
+          }
+        },
+        "after": {
+          "cs": {
+            "zone": "neck",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.0026038051820583214,
+            "purr": 0.01853916177800933,
+            "tailWag": 0.007070802410514957,
+            "earsFlat": 0.001388404544489605,
+            "headLift": 0.001911548162685712,
+            "eyeOpenScale": 0.5724907542574632,
+            "petCount": 3
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "neck",
+            "catPetCount": 3
+          },
+          "app": {
+            "patCount": 3,
+            "lastPetZone": "neck",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "neck",
+            "noteText": "Булочка замурчала — вы погладили её 3 раза по шее. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "analysis": {
+          "label": "zone-neck",
+          "sampleCount": 155,
+          "activeSamples": 109,
+          "sampleErrors": 0,
+          "peaks": {
+            "progress": 0.9976071428571429,
+            "handOpacity": 0.9999999999999972,
+            "squint": 0.779999989849195,
+            "purr": 0.8799959872982693,
+            "tailWag": 0.3999989685944302,
+            "earsFlat": 0.999999999202668,
+            "headLift": 0.25999995816588356,
+            "minEyeOpenScale": 0.1601038453847178,
+            "maxEyeOpenScale": 0.5271744911724876
+          },
+          "firstActiveT": 142.2,
+          "lastActiveT": 2918.4,
+          "firstHandT": 142.2,
+          "lastHandT": 2918.4,
+          "handDropWhileActive": 0,
+          "maxGapMs": 53.2,
+          "maxActiveGapMs": 53.2,
+          "domSamples": 106,
+          "domMismatchCount": 0,
+          "domMismatch": [],
+          "noteTexts": [
+            "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх."
+          ],
+          "phasesAll": [
+            "idle",
+            "stroking",
+            "leaving"
+          ],
+          "phasesActive": [
+            "stroking"
+          ],
+          "transitions": [
+            {
+              "t": 22.6,
+              "active": null,
+              "progress": 0,
+              "handVisible": false,
+              "handOpacity": 0,
+              "mood": "back",
+              "activeBtns": []
+            },
+            {
+              "t": 142.2,
+              "active": "neck",
+              "progress": 0.007,
+              "handVisible": true,
+              "handOpacity": 0.197,
+              "mood": "neck",
+              "activeBtns": [
+                "neck"
+              ]
+            },
+            {
+              "t": 2932.4,
+              "active": null,
+              "progress": 1,
+              "handVisible": true,
+              "handOpacity": 1,
+              "mood": "neck",
+              "activeBtns": []
+            }
+          ]
+        },
+        "entered": true,
+        "completed": true,
+        "clickMs": 160,
+        "focusInfo": {
+          "isPetZone": true,
+          "zone": "neck",
+          "tag": "BUTTON"
+        }
+      },
+      "chin": {
+        "before": {
+          "cs": {
+            "zone": "neck",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.001960214501254245,
+            "purr": 0.015297560137940487,
+            "tailWag": 0.005783713605009745,
+            "earsFlat": 0.001000555432380293,
+            "headLift": 0.0014967640385207723,
+            "eyeOpenScale": 0.5728321610930907,
+            "petCount": 3
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "neck",
+            "catPetCount": 3
+          },
+          "app": {
+            "patCount": 3,
+            "lastPetZone": "neck",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "neck",
+            "noteText": "Булочка замурчала — вы погладили её 3 раза по шее. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "snapshot": {
+          "cs": {
+            "zone": "chin",
+            "active": "chin",
+            "phase": "stroking",
+            "progress": 0.376499999999999,
+            "handVisible": true,
+            "handOpacity": 0.9999967937226569,
+            "squint": 0.8391130441669176,
+            "purr": 0.8319620007865827,
+            "tailWag": 0.6449340378150904,
+            "earsFlat": 0.27989701287087115,
+            "headLift": 0.9972722537104901,
+            "eyeOpenScale": 0.1287460252346869,
+            "petCount": 4
+          },
+          "dom": {
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "activeBtns": [
+              "chin"
+            ],
+            "mood": "chin",
+            "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+            "focusedZone": "chin",
+            "focusedIsPetZone": true
+          }
+        },
+        "shot": {
+          "file": "preview-cat-chin.png",
+          "bytes": 1563682,
+          "ms": 637,
+          "before": {
+            "cs": {
+              "zone": "chin",
+              "active": "chin",
+              "phase": "stroking",
+              "progress": 0.376499999999999,
+              "handVisible": true,
+              "handOpacity": 0.9999967937226569,
+              "squint": 0.8391130441669176,
+              "purr": 0.8319620007865827,
+              "tailWag": 0.6449340378150904,
+              "earsFlat": 0.27989701287087115,
+              "headLift": 0.9972722537104901,
+              "eyeOpenScale": 0.1287460252346869,
+              "petCount": 4
+            },
+            "dom": {
+              "panelOpen": true,
+              "panelAriaHidden": "false",
+              "activeBtns": [
+                "chin"
+              ],
+              "mood": "chin",
+              "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+              "focusedZone": "chin",
+              "focusedIsPetZone": true
+            }
+          },
+          "after": {
+            "active": "chin",
+            "progress": 0.615,
+            "handVisible": true,
+            "handOpacity": 1,
+            "mood": "chin",
+            "activeBtns": [
+              "chin"
+            ]
+          }
+        },
+        "after": {
+          "cs": {
+            "zone": "chin",
+            "active": null,
+            "phase": "idle",
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "squint": 0.0021099027962352486,
+            "purr": 0.014597075787101744,
+            "tailWag": 0.009395075531214844,
+            "earsFlat": 0,
+            "headLift": 0.005754206269603382,
+            "eyeOpenScale": 0.5727527556438754,
+            "petCount": 4
+          },
+          "state": {
+            "doorOpen": true,
+            "rolling": false,
+            "curtainsClosed": false,
+            "time": "evening",
+            "ceilingOn": true,
+            "radioOn": false,
+            "temp": 220,
+            "catZone": "chin",
+            "catPetCount": 4
+          },
+          "app": {
+            "patCount": 4,
+            "lastPetZone": "chin",
+            "hasPatCount": true,
+            "hasLastPetZone": true
+          },
+          "dom": {
+            "mood": "chin",
+            "noteText": "Булочка замурчала — вы погладили её 4 раза под подбородком. Кажется, она очень довольна.",
+            "activeBtns": [],
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "bodyPanelOpen": true
+          }
+        },
+        "analysis": {
+          "label": "zone-chin",
+          "sampleCount": 147,
+          "activeSamples": 103,
+          "sampleErrors": 0,
+          "peaks": {
+            "progress": 0.9846071428571426,
+            "handOpacity": 0.9999999999999958,
+            "squint": 0.8399999861539434,
+            "purr": 0.8399955180622913,
+            "tailWag": 0.6499979905132,
+            "earsFlat": 0.2799999997070902,
+            "headLift": 0.9999998028694319,
+            "minEyeOpenScale": 0.12827552734494527,
+            "maxEyeOpenScale": 0.5237363747815571
+          },
+          "firstActiveT": 171.3,
+          "lastActiveT": 2900.7,
+          "firstHandT": 171.3,
+          "lastHandT": 2900.7,
+          "handDropWhileActive": 0,
+          "maxGapMs": 52.5,
+          "maxActiveGapMs": 51.3,
+          "domSamples": 100,
+          "domMismatchCount": 0,
+          "domMismatch": [],
+          "noteTexts": [
+            "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия."
+          ],
+          "phasesAll": [
+            "idle",
+            "stroking",
+            "leaving"
+          ],
+          "phasesActive": [
+            "stroking"
+          ],
+          "transitions": [
+            {
+              "t": 29.6,
+              "active": null,
+              "progress": 0,
+              "handVisible": false,
+              "handOpacity": 0,
+              "mood": "neck",
+              "activeBtns": []
+            },
+            {
+              "t": 171.3,
+              "active": "chin",
+              "progress": 0.006,
+              "handVisible": true,
+              "handOpacity": 0.196,
+              "mood": "chin",
+              "activeBtns": [
+                "chin"
+              ]
+            },
+            {
+              "t": 2951.6,
+              "active": null,
+              "progress": 1,
+              "handVisible": true,
+              "handOpacity": 1,
+              "mood": "chin",
+              "activeBtns": []
+            }
+          ]
+        },
+        "entered": true,
+        "completed": true,
+        "clickMs": 185,
+        "focusInfo": {
+          "isPetZone": true,
+          "zone": "chin",
+          "tag": "BUTTON"
+        }
+      }
+    },
+    "dominance": {
+      "tailWag": {
+        "expectedZone": "back",
+        "winner": "back",
+        "values": {
+          "head": 0.4499988013896288,
+          "back": 0.9999974530086677,
+          "neck": 0.3999989685944302,
+          "chin": 0.6499979905132
+        },
+        "margin": 0.1,
+        "expectedValue": 1,
+        "othersMax": 0.65,
+        "pass": true
+      },
+      "earsFlat": {
+        "expectedZone": "neck",
+        "winner": "neck",
+        "values": {
+          "head": 0.21999999982072993,
+          "back": 0.09999999992377526,
+          "neck": 0.999999999202668,
+          "chin": 0.2799999997070902
+        },
+        "margin": 0.05,
+        "expectedValue": 1,
+        "othersMax": 0.28,
+        "pass": true
+      },
+      "headLift": {
+        "expectedZone": "chin",
+        "winner": "chin",
+        "values": {
+          "head": 0.09999998364651959,
+          "back": 0.02999999533247973,
+          "neck": 0.25999995816588356,
+          "chin": 0.9999998028694319
+        },
+        "margin": 0.1,
+        "expectedValue": 1,
+        "othersMax": 0.26,
+        "pass": true
+      },
+      "squint": {
+        "expectedZone": "head",
+        "winner": "head",
+        "values": {
+          "head": 0.9199999877896468,
+          "back": 0.6199999922474047,
+          "neck": 0.779999989849195,
+          "chin": 0.8399999861539434
+        },
+        "margin": 0.05,
+        "expectedValue": 0.92,
+        "othersMax": 0.84,
+        "pass": true
+      },
+      "purr": {
+        "expectedZone": "head",
+        "winner": "head",
+        "values": {
+          "head": 0.9499955785961287,
+          "back": 0.7199968220300587,
+          "neck": 0.8799959872982693,
+          "chin": 0.8399955180622913
+        },
+        "margin": 0.05,
+        "expectedValue": 0.95,
+        "othersMax": 0.88,
+        "pass": true
+      }
+    },
+    "switch": {
+      "before": {
+        "cs": {
+          "zone": "chin",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0.0014464638854796588,
+          "purr": 0.011305272616231411,
+          "tailWag": 0.007192347922679379,
+          "earsFlat": 0,
+          "headLift": 0.004156540478416031,
+          "eyeOpenScale": 0.5731046914097419,
+          "petCount": 4
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "chin",
+          "catPetCount": 4
+        },
+        "app": {
+          "patCount": 4,
+          "lastPetZone": "chin",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "chin",
+          "noteText": "Булочка замурчала — вы погладили её 4 раза под подбородком. Кажется, она очень довольна.",
+          "activeBtns": [],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "enteredHead": true,
+      "preSwitch": {
+        "cs": {
+          "zone": "head",
+          "active": "head",
+          "phase": "stroking",
+          "progress": 0.134178571428573,
+          "handVisible": true,
+          "handOpacity": 0.9889839282023721,
+          "squint": 0.8400266939544786,
+          "purr": 0.7692798307486806,
+          "tailWag": 0.3707490132985249,
+          "earsFlat": 0.2068571544444247,
+          "headLift": 0.08803302709673996,
+          "eyeOpenScale": 0.12826135960457977,
+          "petCount": 5
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "head",
+          "catPetCount": 5
+        },
+        "app": {
+          "patCount": 5,
+          "lastPetZone": "head",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "head",
+          "noteText": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит.",
+          "activeBtns": [
+            "head"
+          ],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "enteredChin": true,
+      "activeChinSnap": {
+        "cs": {
+          "zone": "chin",
+          "active": "chin",
+          "phase": "stroking",
+          "progress": 0.21635714285714397,
+          "handVisible": true,
+          "handOpacity": 0.9999982105459775,
+          "squint": 0.8408508348156237,
+          "purr": 0.8402797957306873,
+          "tailWag": 0.6348795486526485,
+          "earsFlat": 0.2793055506507877,
+          "headLift": 0.9695333300593845,
+          "eyeOpenScale": 0.12782417595368642,
+          "petCount": 6
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "chin",
+          "catPetCount": 6
+        },
+        "app": {
+          "patCount": 6,
+          "lastPetZone": "chin",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "chin",
+          "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+          "activeBtns": [
+            "chin"
+          ],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "completed": true,
+      "after": {
+        "cs": {
+          "zone": "chin",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0.002319338214267337,
+          "purr": 0.015562900578218504,
+          "tailWag": 0.010045887731861025,
+          "earsFlat": 0,
+          "headLift": 0.006243039311998619,
+          "eyeOpenScale": 0.5726416560188011,
+          "petCount": 6
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "chin",
+          "catPetCount": 6
+        },
+        "app": {
+          "patCount": 6,
+          "lastPetZone": "chin",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "chin",
+          "noteText": "Булочка замурчала — вы погладили её 6 раз под подбородком. Кажется, она очень довольна.",
+          "activeBtns": [],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "analysis": {
+        "evHead": {
+          "t": 163.7,
+          "zone": "head",
+          "stateActive": null,
+          "stateHandVisible": false
+        },
+        "evChin": {
+          "t": 661.1,
+          "zone": "chin",
+          "stateActive": "head",
+          "stateProgress": 0.178,
+          "stateHandVisible": true,
+          "mood": "head"
+        },
+        "sampleCount": 180,
+        "maxGapMs": 77.2,
+        "msBetweenClicks": 497.4,
+        "lastPre": {
+          "t": 604.6,
+          "active": "head",
+          "progress": 0.158,
+          "handVisible": true,
+          "handOpacity": 0.995
+        },
+        "endT": 3467.2,
+        "windowSamples": 105,
+        "activeValuesInWindow": [
+          "chin"
+        ],
+        "handHiddenSamplesInWindow": 0,
+        "minHandOpacity": 0.999,
+        "maxHandOpacity": 1,
+        "maxOpacityDrop": 0,
+        "dropAt": null,
+        "maxOpacityJump": 0,
+        "firstChin": {
+          "t": 681.8,
+          "afterClickMs": 20.7,
+          "progress": 0.006,
+          "handVisible": true,
+          "handOpacity": 0.998
+        },
+        "badAfterClickCount": 0,
+        "badAfterClick": [],
+        "chinSamples": 107,
+        "domMismatchCount": 0,
+        "domMismatch": [],
+        "chinMaxProgress": 0.987,
+        "activeAfterEnd": [
+          null
+        ],
+        "phasesActive": [
+          "stroking"
+        ],
+        "noteTextsChin": [
+          "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия."
+        ]
+      },
+      "chinClickError": null
+    },
+    "close": {
+      "before": {
+        "cs": {
+          "zone": "chin",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0.0014013021234208923,
+          "purr": 0.011065165316279484,
+          "tailWag": 0.007032704708340361,
+          "earsFlat": 0,
+          "headLift": 0.004044488673621286,
+          "eyeOpenScale": 0.5731286484599847,
+          "petCount": 6
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "chin",
+          "catPetCount": 6
+        },
+        "app": {
+          "patCount": 6,
+          "lastPetZone": "chin",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "chin",
+          "noteText": "Булочка замурчала — вы погладили её 6 раз под подбородком. Кажется, она очень довольна.",
+          "activeBtns": [],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "zone": "back",
+      "entered": true,
+      "preClose": {
+        "cs": {
+          "zone": "back",
+          "active": "back",
+          "phase": "stroking",
+          "progress": 0.1579642857142868,
+          "handVisible": true,
+          "handOpacity": 0.9950461984140561,
+          "squint": 0.585051952505158,
+          "purr": 0.6180159171464937,
+          "tailWag": 0.869746247499602,
+          "earsFlat": 0.09637476111303385,
+          "headLift": 0.027634491787148233,
+          "eyeOpenScale": 0.2635183206506838,
+          "petCount": 7
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "back",
+          "catPetCount": 7
+        },
+        "app": {
+          "patCount": 7,
+          "lastPetZone": "back",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "back",
+          "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+          "activeBtns": [
+            "back"
+          ],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "closedClass": true,
+      "handHidden": true,
+      "handHiddenMs": 595,
+      "after": {
+        "cs": {
+          "zone": "back",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0.0013464411330075577,
+          "purr": 0.010697836949725767,
+          "tailWag": 0.012410974788462087,
+          "earsFlat": 0,
+          "headLift": 0,
+          "eyeOpenScale": 0.5731577506792912,
+          "petCount": 7
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "back",
+          "catPetCount": 7
+        },
+        "app": {
+          "patCount": 7,
+          "lastPetZone": "back",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "back",
+          "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+          "activeBtns": [
+            "back"
+          ],
+          "panelOpen": false,
+          "panelAriaHidden": "true",
+          "bodyPanelOpen": false
+        }
+      },
+      "panelVis": {
+        "open": false,
+        "ariaHidden": "true",
+        "visibility": "hidden",
+        "opacity": 0,
+        "bodyPanelOpen": false
+      },
+      "transitions": [
+        {
+          "t": 47.7,
+          "active": null,
+          "handVisible": false,
+          "handOpacity": 0,
+          "panelOpen": true,
+          "mood": "chin"
+        },
+        {
+          "t": 169.3,
+          "active": "back",
+          "handVisible": true,
+          "handOpacity": 0.136,
+          "panelOpen": true,
+          "mood": "back"
+        },
+        {
+          "t": 780.7,
+          "active": null,
+          "handVisible": true,
+          "handOpacity": 0.817,
+          "panelOpen": false,
+          "mood": "back"
+        },
+        {
+          "t": 1127.1,
+          "active": null,
+          "handVisible": false,
+          "handOpacity": 0.017,
+          "panelOpen": false,
+          "mood": "back"
+        }
+      ]
+    },
+    "regression": {
+      "oven": {
+        "opened": true,
+        "title": "Дровяная печь",
+        "hasPetDeck": 0,
+        "closed": true
+      },
+      "dough": {
+        "opened": true,
+        "title": "Мука и тесто",
+        "hasPetDeck": 0,
+        "closed": true
+      },
+      "errorsAdded": 0
+    }
+  },
+  "mobile": {
+    "ready": {
+      "isReady": true,
+      "hasScene": true,
+      "catHotspotVisible": true,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) B390 GPU (0x0000B080) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "open": {
+      "opened": true,
+      "hasDeck": true
+    },
+    "layout": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "card": {
+        "x": 10,
+        "y": 310.7,
+        "w": 370,
+        "h": 523.3,
+        "left": 10,
+        "top": 310.7,
+        "right": 380,
+        "bottom": 834
+      },
+      "scroll": {
+        "x": 32,
+        "y": 335.7,
+        "w": 334,
+        "h": 478.3,
+        "left": 32,
+        "top": 335.7,
+        "right": 366,
+        "bottom": 814
+      },
+      "deck": {
+        "x": 34,
+        "y": 524.8,
+        "w": 327,
+        "h": 156.5,
+        "left": 34,
+        "top": 524.8,
+        "right": 361,
+        "bottom": 681.4
+      },
+      "note": {
+        "x": 34,
+        "y": 693.4,
+        "w": 327,
+        "h": 74.4,
+        "left": 34,
+        "top": 693.4,
+        "right": 361,
+        "bottom": 767.8
+      },
+      "lead": {
+        "x": 34,
+        "y": 430.3,
+        "w": 327,
+        "h": 80.6,
+        "left": 34,
+        "top": 430.3,
+        "right": 361,
+        "bottom": 510.8
+      },
+      "visibleArea": {
+        "left": 32,
+        "top": 335.7,
+        "right": 366,
+        "bottom": 814
+      },
+      "deckInCard": true,
+      "deckInViewport": true,
+      "deckInVisibleArea": true,
+      "deckAfterLead": true,
+      "leadNextClass": "pet-deck",
+      "deckInsidePanelScroll": true,
+      "noteAfterDeck": true,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollTop": 0,
+      "scrollHeight": 548,
+      "clientHeight": 478,
+      "needsScrollForAll": true,
+      "zones": {
+        "head": {
+          "rect": {
+            "left": 44,
+            "top": 564.4,
+            "right": 193.5,
+            "bottom": 613.4,
+            "width": 149.5,
+            "height": 49
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Голова",
+          "hint": "жмурится и мурчит",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        },
+        "back": {
+          "rect": {
+            "left": 201.5,
+            "top": 564.4,
+            "right": 351,
+            "bottom": 613.4,
+            "width": 149.5,
+            "height": 49
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Спина",
+          "hint": "ходит хвостом",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        },
+        "neck": {
+          "rect": {
+            "left": 44,
+            "top": 621.4,
+            "right": 193.5,
+            "bottom": 670.4,
+            "width": 149.5,
+            "height": 49
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Шея",
+          "hint": "прижимает уши",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        },
+        "chin": {
+          "rect": {
+            "left": 201.5,
+            "top": 621.4,
+            "right": 351,
+            "bottom": 670.4,
+            "width": 149.5,
+            "height": 49
+          },
+          "inViewport": true,
+          "inCard": true,
+          "inVisibleArea": true,
+          "styleVisible": true,
+          "hitSelf": true,
+          "name": "Подбородок",
+          "hint": "поднимает голову",
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true,
+          "hintVisible": true
+        }
+      },
+      "buttonsCount": 4,
+      "buttonData": [
+        {
+          "zone": "head",
+          "action": "pet",
+          "aria": "По голове — жмурится и мурчит",
+          "type": "button",
+          "text": "Голова ЖМУРИТСЯ И МУРЧИТ"
+        },
+        {
+          "zone": "back",
+          "action": "pet",
+          "aria": "По спине — ходит хвостом",
+          "type": "button",
+          "text": "Спина ХОДИТ ХВОСТОМ"
+        },
+        {
+          "zone": "neck",
+          "action": "pet",
+          "aria": "По шее — прижимает уши",
+          "type": "button",
+          "text": "Шея ПРИЖИМАЕТ УШИ"
+        },
+        {
+          "zone": "chin",
+          "action": "pet",
+          "aria": "Под подбородком — поднимает голову",
+          "type": "button",
+          "text": "Подбородок ПОДНИМАЕТ ГОЛОВУ"
+        }
+      ],
+      "panelTitle": "Кошка Булочка",
+      "noteMood": "idle",
+      "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом.",
+      "activeZones": [],
+      "panelOpen": true
+    },
+    "idle": {
+      "cs": {
+        "zone": "head",
+        "active": null,
+        "phase": "idle",
+        "progress": 0,
+        "handVisible": false,
+        "handOpacity": 0,
+        "squint": 0,
+        "purr": 0,
+        "tailWag": 0,
+        "earsFlat": 0,
+        "headLift": 0,
+        "eyeOpenScale": 0.5738719999999999,
+        "petCount": 0
+      },
+      "state": {
+        "doorOpen": true,
+        "rolling": false,
+        "curtainsClosed": false,
+        "time": "evening",
+        "ceilingOn": true,
+        "radioOn": false,
+        "temp": 220,
+        "catZone": "head",
+        "catPetCount": 0
+      },
+      "app": {
+        "patCount": 0,
+        "lastPetZone": null,
+        "hasPatCount": true,
+        "hasLastPetZone": true
+      },
+      "dom": {
+        "mood": "idle",
+        "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом.",
+        "activeBtns": [],
+        "panelOpen": true,
+        "panelAriaHidden": "false",
+        "bodyPanelOpen": true
+      }
+    },
+    "chin": {
+      "before": {
+        "cs": {
+          "zone": "head",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0,
+          "purr": 0,
+          "tailWag": 0,
+          "earsFlat": 0,
+          "headLift": 0,
+          "eyeOpenScale": 0.5738719999999999,
+          "petCount": 0
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "head",
+          "catPetCount": 0
+        },
+        "app": {
+          "patCount": 0,
+          "lastPetZone": null,
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "idle",
+          "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом.",
+          "activeBtns": [],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "snapshot": {
+        "cs": {
+          "zone": "chin",
+          "active": "chin",
+          "phase": "stroking",
+          "progress": 0.3592142857142863,
+          "handVisible": true,
+          "handOpacity": 0.9999942688823849,
+          "squint": 0.838783835697216,
+          "purr": 0.8299468914831697,
+          "tailWag": 0.643638320830352,
+          "earsFlat": 0.27985172852528123,
+          "headLift": 0.9964203133130101,
+          "eyeOpenScale": 0.1289206611100264,
+          "petCount": 1
+        },
+        "dom": {
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "activeBtns": [
+            "chin"
+          ],
+          "mood": "chin",
+          "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+          "focusedZone": "chin",
+          "focusedIsPetZone": true
+        }
+      },
+      "shot": {
+        "file": "preview-cat-mobile.png",
+        "bytes": 450372,
+        "ms": 166,
+        "before": {
+          "cs": {
+            "zone": "chin",
+            "active": "chin",
+            "phase": "stroking",
+            "progress": 0.3592142857142863,
+            "handVisible": true,
+            "handOpacity": 0.9999942688823849,
+            "squint": 0.838783835697216,
+            "purr": 0.8299468914831697,
+            "tailWag": 0.643638320830352,
+            "earsFlat": 0.27985172852528123,
+            "headLift": 0.9964203133130101,
+            "eyeOpenScale": 0.1289206611100264,
+            "petCount": 1
+          },
+          "dom": {
+            "panelOpen": true,
+            "panelAriaHidden": "false",
+            "activeBtns": [
+              "chin"
+            ],
+            "mood": "chin",
+            "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+            "focusedZone": "chin",
+            "focusedIsPetZone": true
+          }
+        },
+        "after": {
+          "active": "chin",
+          "progress": 0.424,
+          "handVisible": true,
+          "handOpacity": 1,
+          "mood": "chin",
+          "activeBtns": [
+            "chin"
+          ]
+        }
+      },
+      "after": {
+        "cs": {
+          "zone": "chin",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0.0032792078326953768,
+          "purr": 0.019674380255147724,
+          "tailWag": 0.012835948786347936,
+          "earsFlat": 0.00046570150484916996,
+          "headLift": 0.008413479465676742,
+          "eyeOpenScale": 0.5721324720625744,
+          "petCount": 1
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "chin",
+          "catPetCount": 1
+        },
+        "app": {
+          "patCount": 1,
+          "lastPetZone": "chin",
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "dom": {
+          "mood": "chin",
+          "noteText": "Булочка замурчала — вы погладили её 1 раз под подбородком. Кажется, она очень довольна.",
+          "activeBtns": [],
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "bodyPanelOpen": true
+        }
+      },
+      "analysis": {
+        "label": "mobile-chin",
+        "sampleCount": 174,
+        "activeSamples": 124,
+        "sampleErrors": 0,
+        "peaks": {
+          "progress": 0.9975714285714272,
+          "handOpacity": 0.9999999999999971,
+          "squint": 0.8399999890524855,
+          "purr": 0.8399961384171246,
+          "tailWag": 0.6499982908303943,
+          "earsFlat": 0.2799999997765796,
+          "headLift": 0.9999998390094226,
+          "minEyeOpenScale": 0.1282755258073499,
+          "maxEyeOpenScale": 0.5401685950629599
+        },
+        "firstActiveT": 133,
+        "lastActiveT": 2888.5,
+        "firstHandT": 133,
+        "lastHandT": 2888.5,
+        "handDropWhileActive": 0,
+        "maxGapMs": 59.8,
+        "maxActiveGapMs": 37,
+        "domSamples": 120,
+        "domMismatchCount": 0,
+        "domMismatch": [],
+        "noteTexts": [
+          "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия."
+        ],
+        "phasesAll": [
+          "idle",
+          "stroking",
+          "leaving"
+        ],
+        "phasesActive": [
+          "stroking"
+        ],
+        "transitions": [
+          {
+            "t": 22.6,
+            "active": null,
+            "progress": 0,
+            "handVisible": false,
+            "handOpacity": 0,
+            "mood": "idle",
+            "activeBtns": []
+          },
+          {
+            "t": 133,
+            "active": "chin",
+            "progress": 0.004,
+            "handVisible": true,
+            "handOpacity": 0.135,
+            "mood": "chin",
+            "activeBtns": [
+              "chin"
+            ]
+          },
+          {
+            "t": 2910.7,
+            "active": null,
+            "progress": 1,
+            "handVisible": true,
+            "handOpacity": 1,
+            "mood": "chin",
+            "activeBtns": []
+          }
+        ]
+      },
+      "entered": true,
+      "completed": true,
+      "focusInfo": {
+        "isPetZone": true,
+        "zone": "chin"
+      }
+    },
+    "close": {
+      "closed": true,
+      "info": {
+        "panelOpen": false,
+        "ariaHidden": "true",
+        "visibility": "hidden",
+        "opacity": 0,
+        "bodyPanelOpen": false,
+        "csActive": null,
+        "handVisible": false,
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "innerWidth": 390
+      }
+    }
+  },
+  "observed": {
+    "peaksByZone": {
+      "head": {
+        "snapshot": {
+          "progress": 0.3668214285714296,
+          "handOpacity": 0.9999955615262915,
+          "squint": 0.9188402277263311,
+          "purr": 0.9396475626515151,
+          "tailWag": 0.44600682129055075,
+          "earsFlat": 0.2199007012656416,
+          "headLift": 0.0996822815971092,
+          "eyeOpenScale": 0.08645298671755766
+        },
+        "peaks": {
+          "progress": 0.9965714285714273,
+          "handOpacity": 0.9999999999999972,
+          "squint": 0.9199999877896468,
+          "purr": 0.9499955785961287,
+          "tailWag": 0.4499988013896288,
+          "earsFlat": 0.21999999982072993,
+          "headLift": 0.09999998364651959,
+          "minEyeOpenScale": 0.08583776647725051,
+          "maxEyeOpenScale": 0.5366656136108476
+        },
+        "dom": {
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "activeBtns": [
+            "head"
+          ],
+          "mood": "head",
+          "noteText": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит.",
+          "focusedZone": "head",
+          "focusedIsPetZone": true
+        }
+      },
+      "back": {
+        "snapshot": {
+          "progress": 0.3635357142857152,
+          "handOpacity": 0.9999950434469083,
+          "squint": 0.6191717024966532,
+          "purr": 0.7119421454945161,
+          "tailWag": 0.9907779485400331,
+          "earsFlat": 0.099951639882039,
+          "headLift": 0.02989964512433647,
+          "eyeOpenScale": 0.24541874863319535
+        },
+        "peaks": {
+          "progress": 0.999749999999999,
+          "handOpacity": 0.9999999999999974,
+          "squint": 0.6199999922474047,
+          "purr": 0.7199968220300587,
+          "tailWag": 0.9999974530086677,
+          "earsFlat": 0.09999999992377526,
+          "headLift": 0.02999999533247973,
+          "minEyeOpenScale": 0.24497936411253474,
+          "maxEyeOpenScale": 0.5486607254362876
+        },
+        "dom": {
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "activeBtns": [
+            "back"
+          ],
+          "mood": "back",
+          "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+          "focusedZone": "back",
+          "focusedIsPetZone": true
+        }
+      },
+      "neck": {
+        "snapshot": {
+          "progress": 0.35925000000000057,
+          "handOpacity": 0.9999942757556013,
+          "squint": 0.7788723425337927,
+          "purr": 0.8695534739919273,
+          "tailWag": 0.39616101801294734,
+          "earsFlat": 0.9994708560257013,
+          "headLift": 0.25906980251785483,
+          "eyeOpenScale": 0.16070203071141398
+        },
+        "peaks": {
+          "progress": 0.9976071428571429,
+          "handOpacity": 0.9999999999999972,
+          "squint": 0.779999989849195,
+          "purr": 0.8799959872982693,
+          "tailWag": 0.3999989685944302,
+          "earsFlat": 0.999999999202668,
+          "headLift": 0.25999995816588356,
+          "minEyeOpenScale": 0.1601038453847178,
+          "maxEyeOpenScale": 0.5271744911724876
+        },
+        "dom": {
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "activeBtns": [
+            "neck"
+          ],
+          "mood": "neck",
+          "noteText": "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх.",
+          "focusedZone": "neck",
+          "focusedIsPetZone": true
+        }
+      },
+      "chin": {
+        "snapshot": {
+          "progress": 0.376499999999999,
+          "handOpacity": 0.9999967937226569,
+          "squint": 0.8391130441669176,
+          "purr": 0.8319620007865827,
+          "tailWag": 0.6449340378150904,
+          "earsFlat": 0.27989701287087115,
+          "headLift": 0.9972722537104901,
+          "eyeOpenScale": 0.1287460252346869
+        },
+        "peaks": {
+          "progress": 0.9846071428571426,
+          "handOpacity": 0.9999999999999958,
+          "squint": 0.8399999861539434,
+          "purr": 0.8399955180622913,
+          "tailWag": 0.6499979905132,
+          "earsFlat": 0.2799999997070902,
+          "headLift": 0.9999998028694319,
+          "minEyeOpenScale": 0.12827552734494527,
+          "maxEyeOpenScale": 0.5237363747815571
+        },
+        "dom": {
+          "panelOpen": true,
+          "panelAriaHidden": "false",
+          "activeBtns": [
+            "chin"
+          ],
+          "mood": "chin",
+          "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+          "focusedZone": "chin",
+          "focusedIsPetZone": true
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "name": "desktop: страница готова (is-ready, 3D-сцена и canvas активны)",
+      "pass": true,
+      "info": {
+        "isReady": true,
+        "hasScene": true,
+        "fallbackHidden": true,
+        "loaderHidden": true,
+        "canvas": {
+          "w": 1440,
+          "h": 900
+        },
+        "catHotspotVisible": true,
+        "visibleHotspots": 6,
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) B390 GPU (0x0000B080) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    {
+      "name": "desktop: метка кота .hotspot[data-id=\"cat\"] видна",
+      "pass": true,
+      "info": {
+        "visibleHotspots": 6
+      }
+    },
+    {
+      "name": "desktop: ошибок консоли нет после загрузки",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop: карточка кота открылась по клику .hotspot[data-id=\"cat\"]",
+      "pass": true,
+      "info": {
+        "opened": true,
+        "title": "Кошка Булочка"
+      }
+    },
+    {
+      "name": "desktop: в карточке есть .pet-deck и 4 .pet-zone",
+      "pass": true,
+      "info": {
+        "deckCount": 1,
+        "zoneCount": 4
+      }
+    },
+    {
+      "name": "desktop: скриншот preview-cat-idle.png сохранён",
+      "pass": true,
+      "info": {
+        "bytes": 1594021
+      }
+    },
+    {
+      "name": "desktop: .pet-deck расположен сразу после lead",
+      "pass": true,
+      "info": {
+        "deckAfterLead": true,
+        "leadNextClass": "pet-deck",
+        "deckInsidePanelScroll": true
+      }
+    },
+    {
+      "name": "desktop: 4 кнопки .pet-zone[data-action=\"pet\"] с data-zone head/back/neck/chin",
+      "pass": true,
+      "info": {
+        "buttonsCount": 4,
+        "buttonData": [
+          {
+            "zone": "head",
+            "action": "pet",
+            "aria": "По голове — жмурится и мурчит",
+            "type": "button",
+            "text": "Голова ЖМУРИТСЯ И МУРЧИТ"
+          },
+          {
+            "zone": "back",
+            "action": "pet",
+            "aria": "По спине — ходит хвостом",
+            "type": "button",
+            "text": "Спина ХОДИТ ХВОСТОМ"
+          },
+          {
+            "zone": "neck",
+            "action": "pet",
+            "aria": "По шее — прижимает уши",
+            "type": "button",
+            "text": "Шея ПРИЖИМАЕТ УШИ"
+          },
+          {
+            "zone": "chin",
+            "action": "pet",
+            "aria": "Под подбородком — поднимает голову",
+            "type": "button",
+            "text": "Подбородок ПОДНИМАЕТ ГОЛОВУ"
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop/head: видимое имя «Голова» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Голова",
+        "aria": "По голове — жмурится и мурчит",
+        "expectedAria": "По голове — жмурится и мурчит",
+        "hint": "жмурится и мурчит",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "desktop/back: видимое имя «Спина» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Спина",
+        "aria": "По спине — ходит хвостом",
+        "expectedAria": "По спине — ходит хвостом",
+        "hint": "ходит хвостом",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "desktop/neck: видимое имя «Шея» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Шея",
+        "aria": "По шее — прижимает уши",
+        "expectedAria": "По шее — прижимает уши",
+        "hint": "прижимает уши",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "desktop/chin: видимое имя «Подбородок» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Подбородок",
+        "aria": "Под подбородком — поднимает голову",
+        "expectedAria": "Под подбородком — поднимает голову",
+        "hint": "поднимает голову",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "desktop: все 4 кнопки .pet-zone видны в пределах вьюпорта и panel-card (не перекрыты)",
+      "pass": true,
+      "info": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "visibleArea": {
+          "left": 1029,
+          "top": 129.9,
+          "right": 1369,
+          "bottom": 776.1
+        },
+        "zones": {
+          "head": {
+            "rect": {
+              "left": 1045,
+              "top": 398.2,
+              "right": 1193.5,
+              "bottom": 454.5,
+              "width": 148.5,
+              "height": 56.4
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          },
+          "back": {
+            "rect": {
+              "left": 1201.5,
+              "top": 398.2,
+              "right": 1350,
+              "bottom": 454.5,
+              "width": 148.5,
+              "height": 56.4
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          },
+          "neck": {
+            "rect": {
+              "left": 1045,
+              "top": 462.5,
+              "right": 1193.5,
+              "bottom": 518.9,
+              "width": 148.5,
+              "height": 56.4
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          },
+          "chin": {
+            "rect": {
+              "left": 1201.5,
+              "top": 462.5,
+              "right": 1350,
+              "bottom": 518.9,
+              "width": 148.5,
+              "height": 56.4
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          }
+        }
+      }
+    },
+    {
+      "name": "desktop: .pet-deck виден целиком в пределах panel-card и вьюпорта",
+      "pass": true,
+      "info": {
+        "deck": {
+          "x": 1031,
+          "y": 353.5,
+          "w": 333,
+          "h": 179.4,
+          "left": 1031,
+          "top": 353.5,
+          "right": 1364,
+          "bottom": 532.9
+        },
+        "card": {
+          "x": 996,
+          "y": 95.9,
+          "w": 398,
+          "h": 708.1,
+          "left": 996,
+          "top": 95.9,
+          "right": 1394,
+          "bottom": 804.1
+        },
+        "visibleArea": {
+          "left": 1029,
+          "top": 129.9,
+          "right": 1369,
+          "bottom": 776.1
+        },
+        "deckInCard": true,
+        "deckInViewport": true,
+        "deckInVisibleArea": true
+      }
+    },
+    {
+      "name": "desktop: нет горизонтального overflow",
+      "pass": true,
+      "info": {
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "innerWidth": 1440
+      }
+    },
+    {
+      "name": "desktop: API getCatState() содержит все ключи и числовые поля",
+      "pass": true,
+      "info": {
+        "missingCatKeys": [],
+        "badCatNumbers": [],
+        "cat": {
+          "zone": "head",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0,
+          "purr": 0,
+          "tailWag": 0,
+          "earsFlat": 0,
+          "headLift": 0,
+          "eyeOpenScale": 0.5738719999999999,
+          "petCount": 0
+        }
+      }
+    },
+    {
+      "name": "desktop: API getState() содержит catZone и catPetCount; app содержит patCount и lastPetZone",
+      "pass": true,
+      "info": {
+        "catZone": "head",
+        "catPetCount": 0,
+        "app": {
+          "patCount": 0,
+          "lastPetZone": null,
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        }
+      }
+    },
+    {
+      "name": "desktop: исходное состояние покоя (active=null, handVisible=false, handOpacity=0, счётчики 0)",
+      "pass": true,
+      "info": {
+        "cs": {
+          "zone": "head",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0,
+          "purr": 0,
+          "tailWag": 0,
+          "earsFlat": 0,
+          "headLift": 0,
+          "eyeOpenScale": 0.5738719999999999,
+          "petCount": 0
+        },
+        "app": {
+          "patCount": 0,
+          "lastPetZone": null,
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        },
+        "state": {
+          "doorOpen": true,
+          "rolling": false,
+          "curtainsClosed": false,
+          "time": "evening",
+          "ceilingOn": true,
+          "radioOn": false,
+          "temp": 220,
+          "catZone": "head",
+          "catPetCount": 0
+        }
+      }
+    },
+    {
+      "name": "desktop: #panelNote[data-mood=\"idle\"], нет .pet-zone.is-active, текст покоя",
+      "pass": true,
+      "info": {
+        "mood": "idle",
+        "activeBtns": [],
+        "noteText": "Булочка дремлет на подоконнике. Выберите, где её погладить, — и она ответит мурчанием и довольным взглядом."
+      }
+    },
+    {
+      "name": "desktop: ошибок консоли нет после открытия карточки",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/head: клик принят; active===\"head\", progress>0.35 и handVisible на пике",
+      "pass": true,
+      "info": {
+        "entered": true,
+        "active": "head",
+        "progress": 0.367,
+        "handVisible": true,
+        "clickMs": 1056
+      }
+    },
+    {
+      "name": "desktop/head: фокус на нажатой кнопке .pet-zone после клика",
+      "pass": true,
+      "info": {
+        "isPetZone": true,
+        "zone": "head",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "name": "desktop/head: скриншот preview-cat-head.png снят при активной руке",
+      "pass": true,
+      "info": {
+        "file": "preview-cat-head.png",
+        "bytes": 1537799,
+        "shotMs": 642,
+        "beforeProgress": 0.367,
+        "beforeHandOpacity": 1,
+        "afterActive": "head",
+        "afterHandVisible": true
+      }
+    },
+    {
+      "name": "desktop/head: handOpacity > 0.5 на пике",
+      "pass": true,
+      "info": {
+        "atSnapshot": 1,
+        "peak": 1,
+        "threshold": 0.5
+      }
+    },
+    {
+      "name": "desktop/head: squint >= 0.65 (порог)",
+      "pass": true,
+      "info": {
+        "peak": 0.92,
+        "atSnapshot": 0.919,
+        "threshold": 0.65
+      }
+    },
+    {
+      "name": "desktop/head: purr >= 0.65 (порог)",
+      "pass": true,
+      "info": {
+        "peak": 0.95,
+        "atSnapshot": 0.94,
+        "threshold": 0.65
+      }
+    },
+    {
+      "name": "desktop/head: .pet-zone.is-active соответствует зоне на протяжении поглаживания",
+      "pass": true,
+      "info": {
+        "atSnapshot": [
+          "head"
+        ],
+        "activeSamplesChecked": 122,
+        "mismatches": 0,
+        "mismatchExamples": []
+      }
+    },
+    {
+      "name": "desktop/head: #panelNote[data-mood=\"head\"] и текст реакции во время поглаживания",
+      "pass": true,
+      "info": {
+        "mood": "head",
+        "noteText": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит.",
+        "distinctNoteTextsDuringActive": 1
+      }
+    },
+    {
+      "name": "desktop/head: поглаживание завершилось, active===null",
+      "pass": true,
+      "info": {
+        "completed": true,
+        "afterActive": null,
+        "phasesAll": [
+          "idle",
+          "stroking",
+          "leaving"
+        ],
+        "phasesActive": [
+          "stroking"
+        ],
+        "maxActiveGapMs": 50.5
+      }
+    },
+    {
+      "name": "desktop/head: после завершения рука исчезла (handVisible=false, handOpacity<=0.05)",
+      "pass": true,
+      "info": {
+        "handVisible": false,
+        "handOpacity": 0,
+        "phase": "idle",
+        "progress": 0
+      }
+    },
+    {
+      "name": "desktop/head: patCount и petCount выросли на 1",
+      "pass": true,
+      "info": {
+        "patCountBefore": 0,
+        "patCountAfter": 1,
+        "petCountBefore": 0,
+        "petCountAfter": 1
+      }
+    },
+    {
+      "name": "desktop/head: app.lastPetZone, getState().catZone и catPetCount согласованы",
+      "pass": true,
+      "info": {
+        "lastPetZone": "head",
+        "stateCatZone": "head",
+        "stateCatPetCount": 1,
+        "csPetCount": 1
+      }
+    },
+    {
+      "name": "desktop/head: после завершения #panelNote содержит «погладили», data-mood=lastzone, активных кнопок нет",
+      "pass": true,
+      "info": {
+        "mood": "head",
+        "noteText": "Булочка замурчала — вы погладили её 1 раз по голове. Кажется, она очень довольна.",
+        "activeBtns": []
+      }
+    },
+    {
+      "name": "desktop/head: ошибок консоли нет во время и после поглаживания",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/back: клик принят; active===\"back\", progress>0.35 и handVisible на пике",
+      "pass": true,
+      "info": {
+        "entered": true,
+        "active": "back",
+        "progress": 0.364,
+        "handVisible": true,
+        "clickMs": 154
+      }
+    },
+    {
+      "name": "desktop/back: фокус на нажатой кнопке .pet-zone после клика",
+      "pass": true,
+      "info": {
+        "isPetZone": true,
+        "zone": "back",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "name": "desktop/back: скриншот preview-cat-back.png снят при активной руке",
+      "pass": true,
+      "info": {
+        "file": "preview-cat-back.png",
+        "bytes": 1563942,
+        "shotMs": 614,
+        "beforeProgress": 0.364,
+        "beforeHandOpacity": 1,
+        "afterActive": "back",
+        "afterHandVisible": true
+      }
+    },
+    {
+      "name": "desktop/back: handOpacity > 0.5 на пике",
+      "pass": true,
+      "info": {
+        "atSnapshot": 1,
+        "peak": 1,
+        "threshold": 0.5
+      }
+    },
+    {
+      "name": "desktop/back: tailWag >= 0.65 (порог)",
+      "pass": true,
+      "info": {
+        "peak": 1,
+        "atSnapshot": 0.991,
+        "threshold": 0.65
+      }
+    },
+    {
+      "name": "desktop/back: .pet-zone.is-active соответствует зоне на протяжении поглаживания",
+      "pass": true,
+      "info": {
+        "atSnapshot": [
+          "back"
+        ],
+        "activeSamplesChecked": 102,
+        "mismatches": 0,
+        "mismatchExamples": []
+      }
+    },
+    {
+      "name": "desktop/back: #panelNote[data-mood=\"back\"] и текст реакции во время поглаживания",
+      "pass": true,
+      "info": {
+        "mood": "back",
+        "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+        "distinctNoteTextsDuringActive": 1
+      }
+    },
+    {
+      "name": "desktop/back: поглаживание завершилось, active===null",
+      "pass": true,
+      "info": {
+        "completed": true,
+        "afterActive": null,
+        "phasesAll": [
+          "idle",
+          "stroking",
+          "leaving"
+        ],
+        "phasesActive": [
+          "stroking"
+        ],
+        "maxActiveGapMs": 51.6
+      }
+    },
+    {
+      "name": "desktop/back: после завершения рука исчезла (handVisible=false, handOpacity<=0.05)",
+      "pass": true,
+      "info": {
+        "handVisible": false,
+        "handOpacity": 0,
+        "phase": "idle",
+        "progress": 0
+      }
+    },
+    {
+      "name": "desktop/back: patCount и petCount выросли на 1",
+      "pass": true,
+      "info": {
+        "patCountBefore": 1,
+        "patCountAfter": 2,
+        "petCountBefore": 1,
+        "petCountAfter": 2
+      }
+    },
+    {
+      "name": "desktop/back: app.lastPetZone, getState().catZone и catPetCount согласованы",
+      "pass": true,
+      "info": {
+        "lastPetZone": "back",
+        "stateCatZone": "back",
+        "stateCatPetCount": 2,
+        "csPetCount": 2
+      }
+    },
+    {
+      "name": "desktop/back: после завершения #panelNote содержит «погладили», data-mood=lastzone, активных кнопок нет",
+      "pass": true,
+      "info": {
+        "mood": "back",
+        "noteText": "Булочка замурчала — вы погладили её 2 раза по спине. Кажется, она очень довольна.",
+        "activeBtns": []
+      }
+    },
+    {
+      "name": "desktop/back: ошибок консоли нет во время и после поглаживания",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/neck: клик принят; active===\"neck\", progress>0.35 и handVisible на пике",
+      "pass": true,
+      "info": {
+        "entered": true,
+        "active": "neck",
+        "progress": 0.359,
+        "handVisible": true,
+        "clickMs": 160
+      }
+    },
+    {
+      "name": "desktop/neck: фокус на нажатой кнопке .pet-zone после клика",
+      "pass": true,
+      "info": {
+        "isPetZone": true,
+        "zone": "neck",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "name": "desktop/neck: скриншот preview-cat-neck.png снят при активной руке",
+      "pass": true,
+      "info": {
+        "file": "preview-cat-neck.png",
+        "bytes": 1541396,
+        "shotMs": 694,
+        "beforeProgress": 0.359,
+        "beforeHandOpacity": 1,
+        "afterActive": "neck",
+        "afterHandVisible": true
+      }
+    },
+    {
+      "name": "desktop/neck: handOpacity > 0.5 на пике",
+      "pass": true,
+      "info": {
+        "atSnapshot": 1,
+        "peak": 1,
+        "threshold": 0.5
+      }
+    },
+    {
+      "name": "desktop/neck: earsFlat >= 0.65 (порог)",
+      "pass": true,
+      "info": {
+        "peak": 1,
+        "atSnapshot": 0.999,
+        "threshold": 0.65
+      }
+    },
+    {
+      "name": "desktop/neck: .pet-zone.is-active соответствует зоне на протяжении поглаживания",
+      "pass": true,
+      "info": {
+        "atSnapshot": [
+          "neck"
+        ],
+        "activeSamplesChecked": 106,
+        "mismatches": 0,
+        "mismatchExamples": []
+      }
+    },
+    {
+      "name": "desktop/neck: #panelNote[data-mood=\"neck\"] и текст реакции во время поглаживания",
+      "pass": true,
+      "info": {
+        "mood": "neck",
+        "noteText": "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх.",
+        "distinctNoteTextsDuringActive": 1
+      }
+    },
+    {
+      "name": "desktop/neck: поглаживание завершилось, active===null",
+      "pass": true,
+      "info": {
+        "completed": true,
+        "afterActive": null,
+        "phasesAll": [
+          "idle",
+          "stroking",
+          "leaving"
+        ],
+        "phasesActive": [
+          "stroking"
+        ],
+        "maxActiveGapMs": 53.2
+      }
+    },
+    {
+      "name": "desktop/neck: после завершения рука исчезла (handVisible=false, handOpacity<=0.05)",
+      "pass": true,
+      "info": {
+        "handVisible": false,
+        "handOpacity": 0,
+        "phase": "idle",
+        "progress": 0
+      }
+    },
+    {
+      "name": "desktop/neck: patCount и petCount выросли на 1",
+      "pass": true,
+      "info": {
+        "patCountBefore": 2,
+        "patCountAfter": 3,
+        "petCountBefore": 2,
+        "petCountAfter": 3
+      }
+    },
+    {
+      "name": "desktop/neck: app.lastPetZone, getState().catZone и catPetCount согласованы",
+      "pass": true,
+      "info": {
+        "lastPetZone": "neck",
+        "stateCatZone": "neck",
+        "stateCatPetCount": 3,
+        "csPetCount": 3
+      }
+    },
+    {
+      "name": "desktop/neck: после завершения #panelNote содержит «погладили», data-mood=lastzone, активных кнопок нет",
+      "pass": true,
+      "info": {
+        "mood": "neck",
+        "noteText": "Булочка замурчала — вы погладили её 3 раза по шее. Кажется, она очень довольна.",
+        "activeBtns": []
+      }
+    },
+    {
+      "name": "desktop/neck: ошибок консоли нет во время и после поглаживания",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/chin: клик принят; active===\"chin\", progress>0.35 и handVisible на пике",
+      "pass": true,
+      "info": {
+        "entered": true,
+        "active": "chin",
+        "progress": 0.376,
+        "handVisible": true,
+        "clickMs": 185
+      }
+    },
+    {
+      "name": "desktop/chin: фокус на нажатой кнопке .pet-zone после клика",
+      "pass": true,
+      "info": {
+        "isPetZone": true,
+        "zone": "chin",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "name": "desktop/chin: скриншот preview-cat-chin.png снят при активной руке",
+      "pass": true,
+      "info": {
+        "file": "preview-cat-chin.png",
+        "bytes": 1563682,
+        "shotMs": 637,
+        "beforeProgress": 0.376,
+        "beforeHandOpacity": 1,
+        "afterActive": "chin",
+        "afterHandVisible": true
+      }
+    },
+    {
+      "name": "desktop/chin: handOpacity > 0.5 на пике",
+      "pass": true,
+      "info": {
+        "atSnapshot": 1,
+        "peak": 1,
+        "threshold": 0.5
+      }
+    },
+    {
+      "name": "desktop/chin: headLift >= 0.65 (порог)",
+      "pass": true,
+      "info": {
+        "peak": 1,
+        "atSnapshot": 0.997,
+        "threshold": 0.65
+      }
+    },
+    {
+      "name": "desktop/chin: .pet-zone.is-active соответствует зоне на протяжении поглаживания",
+      "pass": true,
+      "info": {
+        "atSnapshot": [
+          "chin"
+        ],
+        "activeSamplesChecked": 100,
+        "mismatches": 0,
+        "mismatchExamples": []
+      }
+    },
+    {
+      "name": "desktop/chin: #panelNote[data-mood=\"chin\"] и текст реакции во время поглаживания",
+      "pass": true,
+      "info": {
+        "mood": "chin",
+        "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+        "distinctNoteTextsDuringActive": 1
+      }
+    },
+    {
+      "name": "desktop/chin: поглаживание завершилось, active===null",
+      "pass": true,
+      "info": {
+        "completed": true,
+        "afterActive": null,
+        "phasesAll": [
+          "idle",
+          "stroking",
+          "leaving"
+        ],
+        "phasesActive": [
+          "stroking"
+        ],
+        "maxActiveGapMs": 51.3
+      }
+    },
+    {
+      "name": "desktop/chin: после завершения рука исчезла (handVisible=false, handOpacity<=0.05)",
+      "pass": true,
+      "info": {
+        "handVisible": false,
+        "handOpacity": 0,
+        "phase": "idle",
+        "progress": 0
+      }
+    },
+    {
+      "name": "desktop/chin: patCount и petCount выросли на 1",
+      "pass": true,
+      "info": {
+        "patCountBefore": 3,
+        "patCountAfter": 4,
+        "petCountBefore": 3,
+        "petCountAfter": 4
+      }
+    },
+    {
+      "name": "desktop/chin: app.lastPetZone, getState().catZone и catPetCount согласованы",
+      "pass": true,
+      "info": {
+        "lastPetZone": "chin",
+        "stateCatZone": "chin",
+        "stateCatPetCount": 4,
+        "csPetCount": 4
+      }
+    },
+    {
+      "name": "desktop/chin: после завершения #panelNote содержит «погладили», data-mood=lastzone, активных кнопок нет",
+      "pass": true,
+      "info": {
+        "mood": "chin",
+        "noteText": "Булочка замурчала — вы погладили её 4 раза под подбородком. Кажется, она очень довольна.",
+        "activeBtns": []
+      }
+    },
+    {
+      "name": "desktop/chin: ошибок консоли нет во время и после поглаживания",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/зоны: max tailWag у зоны «back» (различие зон, запас 0.1)",
+      "pass": true,
+      "info": {
+        "values": {
+          "head": 0.45,
+          "back": 1,
+          "neck": 0.4,
+          "chin": 0.65
+        },
+        "winner": "back",
+        "expected": "back",
+        "margin": 0.1
+      }
+    },
+    {
+      "name": "desktop/зоны: max earsFlat у зоны «neck» (различие зон, запас 0.05)",
+      "pass": true,
+      "info": {
+        "values": {
+          "head": 0.22,
+          "back": 0.1,
+          "neck": 1,
+          "chin": 0.28
+        },
+        "winner": "neck",
+        "expected": "neck",
+        "margin": 0.05
+      }
+    },
+    {
+      "name": "desktop/зоны: max headLift у зоны «chin» (различие зон, запас 0.1)",
+      "pass": true,
+      "info": {
+        "values": {
+          "head": 0.1,
+          "back": 0.03,
+          "neck": 0.26,
+          "chin": 1
+        },
+        "winner": "chin",
+        "expected": "chin",
+        "margin": 0.1
+      }
+    },
+    {
+      "name": "desktop/зоны: max squint у зоны «head» (различие зон, запас 0.05)",
+      "pass": true,
+      "info": {
+        "values": {
+          "head": 0.92,
+          "back": 0.62,
+          "neck": 0.78,
+          "chin": 0.84
+        },
+        "winner": "head",
+        "expected": "head",
+        "margin": 0.05
+      }
+    },
+    {
+      "name": "desktop/зоны: max purr у зоны «head» (различие зон, запас 0.05)",
+      "pass": true,
+      "info": {
+        "values": {
+          "head": 0.95,
+          "back": 0.72,
+          "neck": 0.88,
+          "chin": 0.84
+        },
+        "winner": "head",
+        "expected": "head",
+        "margin": 0.05
+      }
+    },
+    {
+      "name": "desktop/зоны: у четырёх зон разные тексты реакции в #panelNote",
+      "pass": true,
+      "info": {
+        "noteByZone": {
+          "head": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит.",
+          "back": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу.",
+          "neck": "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх.",
+          "chin": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия."
+        }
+      }
+    },
+    {
+      "name": "desktop/switch: head активен перед переключением (active=\"head\", handVisible=true)",
+      "pass": true,
+      "info": {
+        "enteredHead": true,
+        "preSwitch": {
+          "active": "head",
+          "progress": 0.134,
+          "handVisible": true
+        },
+        "evChin": {
+          "t": 661.1,
+          "zone": "chin",
+          "stateActive": "head",
+          "stateProgress": 0.178,
+          "stateHandVisible": true,
+          "mood": "head"
+        },
+        "evHead": {
+          "t": 163.7,
+          "zone": "head",
+          "stateActive": null,
+          "stateHandVisible": false
+        },
+        "msBetweenClicks": 497.4,
+        "chinClickError": null
+      }
+    },
+    {
+      "name": "desktop/switch: после клика по chin active становится \"chin\"",
+      "pass": true,
+      "info": {
+        "enteredChin": true,
+        "firstChin": {
+          "t": 681.8,
+          "afterClickMs": 20.7,
+          "progress": 0.006,
+          "handVisible": true,
+          "handOpacity": 0.998
+        },
+        "msBetweenClicks": 497.4,
+        "activeValuesInWindow": [
+          "chin"
+        ]
+      }
+    },
+    {
+      "name": "desktop/switch: рука не исчезает при переключении (handVisible=true во всех замерах окна)",
+      "pass": true,
+      "info": {
+        "windowSamples": 105,
+        "handHiddenSamplesInWindow": 0,
+        "badAfterClickCount": 0,
+        "badAfterClick": [],
+        "activeValuesInWindow": [
+          "chin"
+        ],
+        "maxGapMs": 77.2
+      }
+    },
+    {
+      "name": "desktop/switch: handOpacity не прыгает (min >= 0.5, max падение <= 0.35 за 20мс-замер)",
+      "pass": true,
+      "info": {
+        "minHandOpacity": 0.999,
+        "maxHandOpacity": 1,
+        "maxOpacityDrop": 0,
+        "dropAt": null,
+        "maxOpacityJump": 0,
+        "thresholdMin": 0.5,
+        "thresholdDrop": 0.35
+      }
+    },
+    {
+      "name": "desktop/switch: .pet-zone.is-active и #panelNote[data-mood] переключились на chin",
+      "pass": true,
+      "info": {
+        "atSnapshot": [
+          "chin"
+        ],
+        "mood": "chin",
+        "domMismatchCount": 0,
+        "domMismatch": []
+      }
+    },
+    {
+      "name": "desktop/switch: patCount и petCount выросли на 2 (head + chin), lastPetZone=\"chin\"",
+      "pass": true,
+      "info": {
+        "patCountBefore": 4,
+        "patCountAfter": 6,
+        "petCountBefore": 4,
+        "petCountAfter": 6,
+        "lastPetZone": "chin",
+        "stateCatZone": "chin",
+        "stateCatPetCount": 6
+      }
+    },
+    {
+      "name": "desktop/switch: поглаживание chin завершилось, рука исчезла, «погладили», data-mood=\"chin\"",
+      "pass": true,
+      "info": {
+        "completed": true,
+        "afterActive": null,
+        "afterHandVisible": false,
+        "afterHandOpacity": 0,
+        "mood": "chin",
+        "noteText": "Булочка замурчала — вы погладили её 6 раз под подбородком. Кажется, она очень довольна."
+      }
+    },
+    {
+      "name": "desktop/switch: ошибок консоли нет при переключении",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/close: поглаживание идёт до закрытия (active=\"back\", handVisible=true)",
+      "pass": true,
+      "info": {
+        "entered": true,
+        "active": "back",
+        "progress": 0.158,
+        "handVisible": true
+      }
+    },
+    {
+      "name": "desktop/close: панель закрылась по #panelClose во время поглаживания",
+      "pass": true,
+      "info": {
+        "closedClass": true,
+        "panelVis": {
+          "open": false,
+          "ariaHidden": "true",
+          "visibility": "hidden",
+          "opacity": 0,
+          "bodyPanelOpen": false
+        }
+      }
+    },
+    {
+      "name": "desktop/close: рука исчезла после закрытия (active===null, handVisible=false, handOpacity<=0.05) за 595мс",
+      "pass": true,
+      "info": {
+        "handHidden": true,
+        "handHiddenMs": 595,
+        "afterActive": null,
+        "afterHandVisible": false,
+        "afterHandOpacity": 0,
+        "timeoutMs": 60000,
+        "transitions": [
+          {
+            "t": 47.7,
+            "active": null,
+            "handVisible": false,
+            "handOpacity": 0,
+            "panelOpen": true,
+            "mood": "chin"
+          },
+          {
+            "t": 169.3,
+            "active": "back",
+            "handVisible": true,
+            "handOpacity": 0.136,
+            "panelOpen": true,
+            "mood": "back"
+          },
+          {
+            "t": 780.7,
+            "active": null,
+            "handVisible": true,
+            "handOpacity": 0.817,
+            "panelOpen": false,
+            "mood": "back"
+          },
+          {
+            "t": 1127.1,
+            "active": null,
+            "handVisible": false,
+            "handOpacity": 0.017,
+            "panelOpen": false,
+            "mood": "back"
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop/close: панель не видна после закрытия (visibility/opacity/aria), .pet-deck скрыт",
+      "pass": true,
+      "info": {
+        "open": false,
+        "ariaHidden": "true",
+        "visibility": "hidden",
+        "opacity": 0,
+        "bodyPanelOpen": false
+      }
+    },
+    {
+      "name": "desktop/close: patCount и petCount выросли на 1, состояние согласовано",
+      "pass": true,
+      "info": {
+        "patCountBefore": 6,
+        "patCountAfter": 7,
+        "petCountAfter": 7,
+        "lastPetZone": "back",
+        "stateCatPetCount": 7
+      }
+    },
+    {
+      "name": "desktop/close: ошибок консоли нет при закрытии во время поглаживания",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "desktop/regression: карточка печи открывается и закрывается, .pet-deck отсутствует",
+      "pass": true,
+      "info": {
+        "opened": true,
+        "title": "Дровяная печь",
+        "hasPetDeck": 0,
+        "closed": true
+      }
+    },
+    {
+      "name": "desktop/regression: карточка теста открывается и закрывается, .pet-deck отсутствует",
+      "pass": true,
+      "info": {
+        "opened": true,
+        "title": "Мука и тесто",
+        "hasPetDeck": 0,
+        "closed": true
+      }
+    },
+    {
+      "name": "desktop/regression: ошибок консоли нет после печи и теста",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "mobile: страница готова (is-ready, сцена, метка кота видна)",
+      "pass": true,
+      "info": {
+        "isReady": true,
+        "hasScene": true,
+        "catHotspotVisible": true,
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) B390 GPU (0x0000B080) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    {
+      "name": "mobile: нет горизонтального overflow до открытия карточки",
+      "pass": true,
+      "info": {
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    {
+      "name": "mobile: ошибок консоли нет после загрузки",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "mobile: карточка кота открылась по клику .hotspot[data-id=\"cat\"]",
+      "pass": true,
+      "info": {
+        "opened": true,
+        "title": "Кошка Булочка"
+      }
+    },
+    {
+      "name": "mobile: в карточке есть .pet-deck и 4 .pet-zone",
+      "pass": true,
+      "info": {
+        "deckCount": 1,
+        "zoneCount": 4
+      }
+    },
+    {
+      "name": "mobile: скриншот preview-cat-mobile-idle.png сохранён",
+      "pass": true,
+      "info": {
+        "bytes": 461762
+      }
+    },
+    {
+      "name": "mobile: .pet-deck расположен сразу после lead",
+      "pass": true,
+      "info": {
+        "deckAfterLead": true,
+        "leadNextClass": "pet-deck",
+        "deckInsidePanelScroll": true
+      }
+    },
+    {
+      "name": "mobile: 4 кнопки .pet-zone[data-action=\"pet\"] с data-zone head/back/neck/chin",
+      "pass": true,
+      "info": {
+        "buttonsCount": 4,
+        "buttonData": [
+          {
+            "zone": "head",
+            "action": "pet",
+            "aria": "По голове — жмурится и мурчит",
+            "type": "button",
+            "text": "Голова ЖМУРИТСЯ И МУРЧИТ"
+          },
+          {
+            "zone": "back",
+            "action": "pet",
+            "aria": "По спине — ходит хвостом",
+            "type": "button",
+            "text": "Спина ХОДИТ ХВОСТОМ"
+          },
+          {
+            "zone": "neck",
+            "action": "pet",
+            "aria": "По шее — прижимает уши",
+            "type": "button",
+            "text": "Шея ПРИЖИМАЕТ УШИ"
+          },
+          {
+            "zone": "chin",
+            "action": "pet",
+            "aria": "Под подбородком — поднимает голову",
+            "type": "button",
+            "text": "Подбородок ПОДНИМАЕТ ГОЛОВУ"
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile/head: видимое имя «Голова» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Голова",
+        "aria": "По голове — жмурится и мурчит",
+        "expectedAria": "По голове — жмурится и мурчит",
+        "hint": "жмурится и мурчит",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "mobile/back: видимое имя «Спина» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Спина",
+        "aria": "По спине — ходит хвостом",
+        "expectedAria": "По спине — ходит хвостом",
+        "hint": "ходит хвостом",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "mobile/neck: видимое имя «Шея» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Шея",
+        "aria": "По шее — прижимает уши",
+        "expectedAria": "По шее — прижимает уши",
+        "hint": "прижимает уши",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "mobile/chin: видимое имя «Подбородок» и aria-label по контракту",
+      "pass": true,
+      "info": {
+        "name": "Подбородок",
+        "aria": "Под подбородком — поднимает голову",
+        "expectedAria": "Под подбородком — поднимает голову",
+        "hint": "поднимает голову",
+        "nameInButton": true,
+        "hintInButton": true
+      }
+    },
+    {
+      "name": "mobile: все 4 кнопки .pet-zone видны в пределах вьюпорта и panel-card (не перекрыты)",
+      "pass": true,
+      "info": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "visibleArea": {
+          "left": 32,
+          "top": 335.7,
+          "right": 366,
+          "bottom": 814
+        },
+        "zones": {
+          "head": {
+            "rect": {
+              "left": 44,
+              "top": 564.4,
+              "right": 193.5,
+              "bottom": 613.4,
+              "width": 149.5,
+              "height": 49
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          },
+          "back": {
+            "rect": {
+              "left": 201.5,
+              "top": 564.4,
+              "right": 351,
+              "bottom": 613.4,
+              "width": 149.5,
+              "height": 49
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          },
+          "neck": {
+            "rect": {
+              "left": 44,
+              "top": 621.4,
+              "right": 193.5,
+              "bottom": 670.4,
+              "width": 149.5,
+              "height": 49
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          },
+          "chin": {
+            "rect": {
+              "left": 201.5,
+              "top": 621.4,
+              "right": 351,
+              "bottom": 670.4,
+              "width": 149.5,
+              "height": 49
+            },
+            "inViewport": true,
+            "inCard": true,
+            "inVisibleArea": true,
+            "hitSelf": true,
+            "styleVisible": true
+          }
+        }
+      }
+    },
+    {
+      "name": "mobile: .pet-deck виден целиком в пределах panel-card и вьюпорта",
+      "pass": true,
+      "info": {
+        "deck": {
+          "x": 34,
+          "y": 524.8,
+          "w": 327,
+          "h": 156.5,
+          "left": 34,
+          "top": 524.8,
+          "right": 361,
+          "bottom": 681.4
+        },
+        "card": {
+          "x": 10,
+          "y": 310.7,
+          "w": 370,
+          "h": 523.3,
+          "left": 10,
+          "top": 310.7,
+          "right": 380,
+          "bottom": 834
+        },
+        "visibleArea": {
+          "left": 32,
+          "top": 335.7,
+          "right": 366,
+          "bottom": 814
+        },
+        "deckInCard": true,
+        "deckInViewport": true,
+        "deckInVisibleArea": true
+      }
+    },
+    {
+      "name": "mobile: нет горизонтального overflow",
+      "pass": true,
+      "info": {
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    {
+      "name": "mobile: panel-card целиком в пределах экрана 390x844",
+      "pass": true,
+      "info": {
+        "card": {
+          "x": 10,
+          "y": 310.7,
+          "w": 370,
+          "h": 523.3,
+          "left": 10,
+          "top": 310.7,
+          "right": 380,
+          "bottom": 834
+        },
+        "viewport": {
+          "w": 390,
+          "h": 844
+        }
+      }
+    },
+    {
+      "name": "mobile: подписи кнопок не выходят за пределы кнопок",
+      "pass": true,
+      "info": {
+        "head": {
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true
+        },
+        "back": {
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true
+        },
+        "neck": {
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true
+        },
+        "chin": {
+          "nameInButton": true,
+          "hintInButton": true,
+          "nameVisible": true
+        }
+      }
+    },
+    {
+      "name": "mobile: исходное состояние покоя (active=null, handVisible=false, data-mood=\"idle\")",
+      "pass": true,
+      "info": {
+        "cs": {
+          "zone": "head",
+          "active": null,
+          "phase": "idle",
+          "progress": 0,
+          "handVisible": false,
+          "handOpacity": 0,
+          "squint": 0,
+          "purr": 0,
+          "tailWag": 0,
+          "earsFlat": 0,
+          "headLift": 0,
+          "eyeOpenScale": 0.5738719999999999,
+          "petCount": 0
+        },
+        "mood": "idle",
+        "activeBtns": [],
+        "app": {
+          "patCount": 0,
+          "lastPetZone": null,
+          "hasPatCount": true,
+          "hasLastPetZone": true
+        }
+      }
+    },
+    {
+      "name": "mobile: ошибок консоли нет после открытия карточки",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "mobile/chin: клик принят; active===\"chin\", progress>0.35, handVisible=true",
+      "pass": true,
+      "info": {
+        "entered": true,
+        "active": "chin",
+        "progress": 0.359,
+        "handVisible": true
+      }
+    },
+    {
+      "name": "mobile/chin: скриншот preview-cat-mobile.png снят при активной руке",
+      "pass": true,
+      "info": {
+        "file": "preview-cat-mobile.png",
+        "bytes": 450372,
+        "shotMs": 166,
+        "beforeProgress": 0.359,
+        "beforeHandOpacity": 1,
+        "afterActive": "chin"
+      }
+    },
+    {
+      "name": "mobile/chin: handOpacity > 0.5 и headLift >= 0.65 на пике",
+      "pass": true,
+      "info": {
+        "handOpacityAtSnapshot": 1,
+        "handOpacityPeak": 1,
+        "headLiftPeak": 1,
+        "squintPeak": 0.84,
+        "threshold": 0.65
+      }
+    },
+    {
+      "name": "mobile/chin: .pet-zone.is-active=\"chin\", #panelNote[data-mood=\"chin\"] и текст реакции",
+      "pass": true,
+      "info": {
+        "activeBtns": [
+          "chin"
+        ],
+        "mood": "chin",
+        "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия.",
+        "mismatches": 0
+      }
+    },
+    {
+      "name": "mobile/chin: завершилось (active===null, рука исчезла, «погладили», mood=\"chin\")",
+      "pass": true,
+      "info": {
+        "completed": true,
+        "afterActive": null,
+        "afterHandVisible": false,
+        "afterHandOpacity": 0,
+        "mood": "chin",
+        "noteText": "Булочка замурчала — вы погладили её 1 раз под подбородком. Кажется, она очень довольна."
+      }
+    },
+    {
+      "name": "mobile/chin: patCount=1, lastPetZone=\"chin\", petCount=1, getState согласован",
+      "pass": true,
+      "info": {
+        "patCount": 1,
+        "lastPetZone": "chin",
+        "petCount": 1,
+        "stateCatPetCount": 1,
+        "stateCatZone": "chin"
+      }
+    },
+    {
+      "name": "mobile/chin: ошибок консоли нет во время и после поглаживания",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "mobile: карточка закрылась по #panelClose, рука не осталась (active=null, handVisible=false)",
+      "pass": true,
+      "info": {
+        "panelOpen": false,
+        "ariaHidden": "true",
+        "visibility": "hidden",
+        "opacity": 0,
+        "bodyPanelOpen": false,
+        "csActive": null,
+        "handVisible": false,
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    {
+      "name": "mobile: нет горизонтального overflow после закрытия",
+      "pass": true,
+      "info": {
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    {
+      "name": "mobile: ошибок консоли нет после закрытия",
+      "pass": true,
+      "info": []
+    },
+    {
+      "name": "общий итог: ошибок консоли и pageerror нет (desktop + mobile)",
+      "pass": true,
+      "info": []
+    }
+  ],
+  "failCount": 0,
+  "errors": [],
+  "fatal": null,
+  "stateByZones": {
+    "head": {
+      "snapshot": {
+        "progress": 0.3668214285714296,
+        "handOpacity": 0.9999955615262915,
+        "squint": 0.9188402277263311,
+        "purr": 0.9396475626515151,
+        "tailWag": 0.44600682129055075,
+        "earsFlat": 0.2199007012656416,
+        "headLift": 0.0996822815971092,
+        "eyeOpenScale": 0.08645298671755766
+      },
+      "peaks": {
+        "progress": 0.997,
+        "handOpacity": 1,
+        "squint": 0.92,
+        "purr": 0.95,
+        "tailWag": 0.45,
+        "earsFlat": 0.22,
+        "headLift": 0.1,
+        "minEyeOpenScale": 0.086
+      },
+      "domAtPeak": {
+        "activeBtns": [
+          "head"
+        ],
+        "mood": "head",
+        "noteText": "Ладонь гладит по голове — Булочка жмурится, прижимает ушки и тихо мурчит."
+      },
+      "after": {
+        "active": null,
+        "phase": "idle",
+        "handVisible": false,
+        "handOpacity": 0,
+        "petCount": 1,
+        "patCount": 1,
+        "lastPetZone": "head",
+        "mood": "head",
+        "noteText": "Булочка замурчала — вы погладили её 1 раз по голове. Кажется, она очень довольна."
+      },
+      "phasesActive": [
+        "stroking"
+      ]
+    },
+    "back": {
+      "snapshot": {
+        "progress": 0.3635357142857152,
+        "handOpacity": 0.9999950434469083,
+        "squint": 0.6191717024966532,
+        "purr": 0.7119421454945161,
+        "tailWag": 0.9907779485400331,
+        "earsFlat": 0.099951639882039,
+        "headLift": 0.02989964512433647,
+        "eyeOpenScale": 0.24541874863319535
+      },
+      "peaks": {
+        "progress": 1,
+        "handOpacity": 1,
+        "squint": 0.62,
+        "purr": 0.72,
+        "tailWag": 1,
+        "earsFlat": 0.1,
+        "headLift": 0.03,
+        "minEyeOpenScale": 0.245
+      },
+      "domAtPeak": {
+        "activeBtns": [
+          "back"
+        ],
+        "mood": "back",
+        "noteText": "Ладонь идёт по спине — хвост Булочки ходит из стороны в сторону, а спинка выгибается навстречу."
+      },
+      "after": {
+        "active": null,
+        "phase": "idle",
+        "handVisible": false,
+        "handOpacity": 0,
+        "petCount": 2,
+        "patCount": 2,
+        "lastPetZone": "back",
+        "mood": "back",
+        "noteText": "Булочка замурчала — вы погладили её 2 раза по спине. Кажется, она очень довольна."
+      },
+      "phasesActive": [
+        "stroking"
+      ]
+    },
+    "neck": {
+      "snapshot": {
+        "progress": 0.35925000000000057,
+        "handOpacity": 0.9999942757556013,
+        "squint": 0.7788723425337927,
+        "purr": 0.8695534739919273,
+        "tailWag": 0.39616101801294734,
+        "earsFlat": 0.9994708560257013,
+        "headLift": 0.25906980251785483,
+        "eyeOpenScale": 0.16070203071141398
+      },
+      "peaks": {
+        "progress": 0.998,
+        "handOpacity": 1,
+        "squint": 0.78,
+        "purr": 0.88,
+        "tailWag": 0.4,
+        "earsFlat": 1,
+        "headLift": 0.26,
+        "minEyeOpenScale": 0.16
+      },
+      "domAtPeak": {
+        "activeBtns": [
+          "neck"
+        ],
+        "mood": "neck",
+        "noteText": "Пальцы перебирают за ушками — Булочка прижимает уши и тянет голову вверх."
+      },
+      "after": {
+        "active": null,
+        "phase": "idle",
+        "handVisible": false,
+        "handOpacity": 0,
+        "petCount": 3,
+        "patCount": 3,
+        "lastPetZone": "neck",
+        "mood": "neck",
+        "noteText": "Булочка замурчала — вы погладили её 3 раза по шее. Кажется, она очень довольна."
+      },
+      "phasesActive": [
+        "stroking"
+      ]
+    },
+    "chin": {
+      "snapshot": {
+        "progress": 0.376499999999999,
+        "handOpacity": 0.9999967937226569,
+        "squint": 0.8391130441669176,
+        "purr": 0.8319620007865827,
+        "tailWag": 0.6449340378150904,
+        "earsFlat": 0.27989701287087115,
+        "headLift": 0.9972722537104901,
+        "eyeOpenScale": 0.1287460252346869
+      },
+      "peaks": {
+        "progress": 0.985,
+        "handOpacity": 1,
+        "squint": 0.84,
+        "purr": 0.84,
+        "tailWag": 0.65,
+        "earsFlat": 0.28,
+        "headLift": 1,
+        "minEyeOpenScale": 0.128
+      },
+      "domAtPeak": {
+        "activeBtns": [
+          "chin"
+        ],
+        "mood": "chin",
+        "noteText": "Щекотно под подбородком — Булочка поднимает голову и закрывает глаза от удовольствия."
+      },
+      "after": {
+        "active": null,
+        "phase": "idle",
+        "handVisible": false,
+        "handOpacity": 0,
+        "petCount": 4,
+        "patCount": 4,
+        "lastPetZone": "chin",
+        "mood": "chin",
+        "noteText": "Булочка замурчала — вы погладили её 4 раза под подбородком. Кажется, она очень довольна."
+      },
+      "phasesActive": [
+        "stroking"
+      ]
+    }
+  }
+}

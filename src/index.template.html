@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120d0a">
+  <meta name="description" content="Тёплый угол — интерактивная 3D-миниатюра комнаты пекаря: дровяная печь, стол с мукой и тестом, полки со свежей выпечкой и кошка Булочка.">
+  <title>Тёплый угол — миниатюрная пекарня</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23251911'/%3E%3Cpath d='M32 52V22M32 24c-7 0-10-3.5-10.5-9.5C28 15 31 18 32 24Zm0 0c7 0 10-3.5 10.5-9.5C36 15 33 18 32 24Zm0 10c-7 0-10.5-3.5-11-10 6.7.2 10.4 3.5 11 10Zm0 0c7 0 10.5-3.5 11-10-6.7.2-10.4 3.5-11 10Z' fill='none' stroke='%23e6b36c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <style>
+/*__STYLES__*/
+  </style>
+</head>
+<body>
+<div id="app">
+  <div class="backdrop" aria-hidden="true"><div class="backdrop__halo"></div></div>
+  <canvas id="stage" tabindex="-1" role="img" aria-label="Объёмная миниатюра комнаты пекаря: кирпичная печь, деревянный стол с мукой и тестом, стеллажи со свежей выпечкой, окно с закатом и кошка на подоконнике. Вращайте сцену перетаскиванием."></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand__mark" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+        <circle cx="28" cy="28" r="26" stroke="currentColor" stroke-opacity=".42" stroke-width="1.1"/>
+        <circle cx="28" cy="28" r="22.4" stroke="currentColor" stroke-opacity=".2" stroke-width="1" stroke-dasharray="1 4.2" stroke-linecap="round"/>
+        <path d="M28 45.5V18.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        <g fill="currentColor">
+          <path d="M28 20.2c-5.1 0-7.7-2.9-7.9-7.7 4.9.2 7.6 2.8 7.9 7.7Z"/>
+          <path d="M28 20.2c5.1 0 7.7-2.9 7.9-7.7-4.9.2-7.6 2.8-7.9 7.7Z"/>
+          <path d="M28 28.1c-5.4 0-8.1-3-8.4-8 5.2.2 8 2.9 8.4 8Z" opacity=".86"/>
+          <path d="M28 28.1c5.4 0 8.1-3 8.4-8-5.2.2-8 2.9-8.4 8Z" opacity=".86"/>
+          <path d="M28 36.1c-5.3 0-8-2.8-8.3-7.8 5.1.2 7.9 2.8 8.3 7.8Z" opacity=".72"/>
+          <path d="M28 36.1c5.3 0 8-2.8 8.3-7.8-5.1.2-7.9 2.8-8.3 7.8Z" opacity=".72"/>
+        </g>
+        <path d="M28 43.4c.5-4.5 3.6-7 8-7.1M28 43.4c-.5-4.5-3.6-7-8-7.1" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" opacity=".75"/>
+      </svg>
+      <div class="brand__text">
+        <span class="brand__eyebrow">миниатюрная пекарня</span>
+        <h1 class="brand__title">Тёплый <em>угол</em></h1>
+        <span class="brand__note">комната пекаря, в которой всегда пахнет хлебом</span>
+      </div>
+    </div>
+    <div class="top-actions" role="group" aria-label="Настройки сцены">
+      <button class="ctl" id="timeBtn" type="button" aria-label="Сменить время суток" title="Сменить время суток">
+        <svg id="timeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.2 15.2A8.6 8.6 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"/>
+          <path d="M17.5 4.2v3M16 5.7h3M20 9.4v2M19 10.4h2" opacity=".75"/>
+        </svg>
+        <span class="ctl__label" id="timeLabel">Вечер</span>
+      </button>
+      <button class="ctl is-on" id="lightBtn" type="button" aria-pressed="true" aria-label="Верхний свет" title="Выключить верхний свет">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 16c0-3-3-3.5-3-7a6 6 0 0 1 12 0c0 3.5-3 4-3 7ZM9.5 19h5M11 22h2"/>
+          <path class="light-rays" d="M1 9h2m18 0h2M3 2l1.5 1.5m15 0L21 2M3 16l1.5-1.5m15 0L21 16"/>
+        </svg>
+        <span class="ctl__label">Свет</span>
+      </button>
+      <button class="ctl" id="soundBtn" type="button" aria-pressed="false" aria-label="Включить звук" title="Включить или выключить звук">
+        <svg id="soundIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9.4h3.2L12 5.5v13l-4.8-3.9H4a1 1 0 0 1-1-1v-3.2a1 1 0 0 1 1-1Z"/>
+          <path id="soundWaves" d="M15.5 9a4.3 4.3 0 0 1 0 6M18 6.4a8 8 0 0 1 0 11.2" opacity="0"/>
+          <path id="soundMute" d="m16 9.5 4.5 5M20.5 9.5 16 14.5" opacity="1"/>
+        </svg>
+        <span class="ctl__label" id="soundLabel">Звук</span>
+      </button>
+      <button class="ctl ctl--icon" id="resetBtn" type="button" aria-label="Сбросить вид камеры" title="Сбросить вид">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4.6 10.5A8 8 0 1 1 6.8 17"/>
+          <path d="M4.2 5.8v4.9h4.9"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="hotspots" id="hotspots" aria-label="Интерактивные предметы пекарни"></nav>
+
+  <aside class="info-panel" id="infoPanel" role="dialog" aria-modal="false" aria-labelledby="panelTitle" aria-hidden="true">
+    <div class="panel-card">
+      <button class="panel__close" id="panelClose" type="button" aria-label="Закрыть карточку" title="Закрыть (Esc)">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13"/></svg>
+      </button>
+      <div class="panel__scroll" id="panelScroll"></div>
+    </div>
+  </aside>
+
+  <div class="dock" aria-label="Подсказка по управлению">
+    <span class="dock__hint"><span class="mouse-glyph" aria-hidden="true"></span><span class="dock__hint-text">Потяните — повернуть · колесо — приблизить · клик — потрогать</span><span class="dock__hint-mobile">Нажмите на золотые метки</span></span>
+    <span class="dock__sep" aria-hidden="true"></span>
+    <span class="progress" title="Сколько предметов вы уже рассмотрели">
+      <span class="progress__dots" id="progressDots" aria-hidden="true"></span>
+      <span class="progress__label">Открыто <span id="progressNum">0</span> / 6</span>
+    </span>
+  </div>
+
+  <div class="hover-tip" id="hoverTip" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="loader" id="loader" role="status" aria-label="Загрузка миниатюры">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+        <circle cx="28" cy="28" r="26" stroke="currentColor" stroke-opacity=".42" stroke-width="1.1"/>
+        <circle cx="28" cy="28" r="22.4" stroke="currentColor" stroke-opacity=".2" stroke-width="1" stroke-dasharray="1 4.2" stroke-linecap="round"/>
+        <path d="M28 45.5V18.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        <g fill="currentColor">
+          <path d="M28 20.2c-5.1 0-7.7-2.9-7.9-7.7 4.9.2 7.6 2.8 7.9 7.7Z"/>
+          <path d="M28 20.2c5.1 0 7.7-2.9 7.9-7.7-4.9.2-7.6 2.8-7.9 7.7Z"/>
+          <path d="M28 28.1c-5.4 0-8.1-3-8.4-8 5.2.2 8 2.9 8.4 8Z" opacity=".86"/>
+          <path d="M28 28.1c5.4 0 8.1-3 8.4-8-5.2.2-8 2.9-8.4 8Z" opacity=".86"/>
+          <path d="M28 36.1c-5.3 0-8-2.8-8.3-7.8 5.1.2 7.9 2.8 8.3 7.8Z" opacity=".72"/>
+          <path d="M28 36.1c5.3 0 8-2.8 8.3-7.8-5.1.2-7.9 2.8-8.3 7.8Z" opacity=".72"/>
+        </g>
+        <path d="M28 43.4c.5-4.5 3.6-7 8-7.1M28 43.4c-.5-4.5-3.6-7-8-7.1" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" opacity=".75"/>
+      </svg>
+      <p class="loader__eyebrow">миниатюрная пекарня</p>
+      <div class="loader__title">Тёплый <em>угол</em></div>
+      <div class="loader__track" aria-hidden="true"></div>
+      <p class="loader__status" id="loaderStatus">Разогреваем печь и замешиваем тесто…</p>
+    </div>
+  </div>
+
+  <div class="fallback" id="fallback" role="alert">
+    <div class="fallback__card">
+      <h2>Нужен JavaScript</h2>
+      <p>В предпросмотре файла скрипты могут не работать. На iPhone и iPad откройте ссылку на страницу в Safari, а не вложение в «Файлах» или мессенджере. В браузере должен быть включён JavaScript.</p>
+    </div>
+  </div>
+</div>
+<script>
+/*__SCRIPT__*/
+</script>
+</body>
+</html>
