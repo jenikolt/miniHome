@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Тёплый угол — миниатюрная пекарня",
+  "short_name": "Тёплый угол",
+  "lang": "ru",
+  "description": "Интерактивная 3D-пекарня с дровяной печью и кошкой Булочкой.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#120d0a",
+  "theme_color": "#120d0a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
